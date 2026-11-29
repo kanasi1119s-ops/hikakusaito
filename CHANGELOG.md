@@ -1,5 +1,13 @@
 # Changelog
 
+## [Unreleased] - 2026-11-29
+
+### Added
+- ChatGPT Proの$500ティアを追加（152プラン）
+
+### Changed
+- Claude Max 20xを公式料金ページの表記に合わせて「Ultra（旧Max 20x）」に更新（$200/月）。ChatGPT Pro 100/200、Claude Pro/Max 5xの確認日を更新
+
 ## [Unreleased] - 2026-10-11
 
 ### Fixed
