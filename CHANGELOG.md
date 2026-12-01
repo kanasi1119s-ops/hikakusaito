@@ -1,5 +1,12 @@
 # Changelog
 
+## [Unreleased] - 2026-12-01
+
+### Fixed
+- 主要9プラン（ChatGPT Plus/Pro×2、Google AI Pro/Ultra×2、Claude Pro/Max×2）の価格を再確認（数値変更なし）、確認日を更新
+- 為替レートを156.77円/USD（2026-10-26時点）に更新
+- 本番依存zodを4.6.5→4.6.7に更新（High脆弱性GHSA-mrhx-c7xc-m3w5の解消）
+
 ## [Unreleased] - 2026-10-11
 
 ### Fixed
