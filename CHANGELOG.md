@@ -1,5 +1,13 @@
 # Changelog
 
+## [Unreleased] - 2026-12-03
+
+### Added
+- ChatGPT Go（米国$8/月・広告あり）を追加（151→152プラン）
+
+### Fixed
+- ChatGPT / Claude / Google AI の主要9プランを再照合（数値変更なし）、確認日とデータ最終更新日を更新
+
 ## [Unreleased] - 2026-10-11
 
 ### Fixed
