@@ -1,5 +1,13 @@
 # Changelog
 
+## [Unreleased] - 2026-12-04
+
+### Added
+- ChatGPT Proの$500ティア（chatgpt-pro-500）を追加（151→152プラン）。二次情報経由のため要再確認
+
+### Fixed
+- ChatGPT Plus/Pro 100/Pro 200、Gemini AI Pro/Ultra 2種、GitHub Copilot Proを再確認（価格変更なし）し確認日を更新
+
 ## [Unreleased] - 2026-10-11
 
 ### Fixed
