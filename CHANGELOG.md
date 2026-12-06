@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased] - 2026-12-06
+
+### Changed
+- Claude「Max 20x」の改称「Ultra」（$200、Proの週10倍）と「Max 5x」→「Max」を公式サイトで確認して反映
+
 ## [Unreleased] - 2026-10-11
 
 ### Fixed
