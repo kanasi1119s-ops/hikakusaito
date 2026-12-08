@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased] - 2026-12-08
+
+### Fixed
+- Claude「Max 20x」を「Ultra（旧Max 20x）」に表記変更（2026-10-30の名称変更、価格据え置き）
+- ChatGPT・Claude・Geminiの主要9プランを再確認し確認日を更新、お知らせを1件追加
+
 ## [Unreleased] - 2026-10-11
 
 ### Fixed
