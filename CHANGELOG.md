@@ -1,5 +1,13 @@
 # Changelog
 
+## [Unreleased] - 2026-12-10
+
+### Fixed
+- 主要8プランを再確認（価格変更なし）、確認日・データ最終更新日を更新
+
+### Added
+- お知らせ: ChatGPT Go/Pro $500ティア、Claude Max 20xのUltra改称の情報（未確認）
+
 ## [Unreleased] - 2026-10-11
 
 ### Fixed
