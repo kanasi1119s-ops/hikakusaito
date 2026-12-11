@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased] - 2026-12-11
+
+### Fixed
+- Claudeの名称変更（Max 5x→Max、Max 20x→Ultra）を公式ページで確認し反映、Proを再確認
+- 為替レートを161.35円/USDに更新
+
 ## [Unreleased] - 2026-10-11
 
 ### Fixed

@@ -1,9 +1,9 @@
 {
-  "dataUpdatedAt": "2026-10-11",
+  "dataUpdatedAt": "2026-12-11",
   "exchangeRate": {
-    "jpyPerUsd": 157.19,
-    "asOf": "2026-09-27",
-    "sourceUrl": "https://tradingeconomics.com/japan/currency",
+    "jpyPerUsd": 161.35,
+    "asOf": "2026-12-11",
+    "sourceUrl": "https://www.xe.com/en-us/currencycharts/?from=USD&to=JPY",
     "note": "為替レートは日々変動します。表示している日本円換算額は上記日付時点の参考値であり、実際のご請求額はクレジットカード会社の適用レート・手数料により異なります。"
   },
   "plans": [
@@ -102,8 +102,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Freeプランの5倍以上の利用量（5時間ごとのセッション制限）。Claude Codeを利用可能。",
       "sourceUrl": "https://claude.com/pricing",
-      "checkedAt": "2026-10-11",
-      "note": "公式サイトを直接取得して確認。",
+      "checkedAt": "2026-12-11",
+      "note": "2026-12-11に公式サイト（claude.com/pricing）を直接取得して再確認。月払い$20、年払いは月額換算$17（前払い$200）。",
       "descriptionJa": "Anthropicが提供する汎用AIチャットアシスタント。文章作成、コーディング支援（Claude Code）、資料の分析などに強みを持つ。",
       "popularityTier": 1
     },
@@ -111,7 +111,7 @@
       "id": "claude-max-5x",
       "company": "Anthropic",
       "service": "Claude",
-      "planName": "Max 5x",
+      "planName": "Max",
       "category": "general_chat",
       "mainModel": "Anthropicの最新Claudeモデル（自動更新）",
       "priceMonthlyUsd": 100,
@@ -125,18 +125,18 @@
       "agentFeature": true,
       "apiIncluded": false,
       "teamPlanAvailable": true,
-      "usageNote": "Proの5倍の利用量枠。年払いは提供されず月払いのみ。",
+      "usageNote": "Proの5倍の利用量枠。年払いは提供されず月払いのみ。2026年10月30日に旧「Max 5x」から「Max」へ名称変更（価格は据え置き）との情報あり。",
       "sourceUrl": "https://claude.com/pricing",
-      "checkedAt": "2026-10-11",
-      "note": "公式サイトを直接取得して確認。",
-      "descriptionJa": "Anthropicが提供する汎用AIチャットアシスタントの上位プラン。Proの5倍の利用量枠を持つ。",
+      "checkedAt": "2026-12-11",
+      "note": "2026-12-11に公式サイト（claude.com/pricing）を直接取得して確認。公式ページ上の名称は「Max」（$100/月）。",
+      "descriptionJa": "Anthropicが提供する汎用AIチャットアシスタントの上位プラン（旧名称「Max 5x」）。Proの5倍の利用量枠を持つ。",
       "popularityTier": 1
     },
     {
       "id": "claude-max-20x",
       "company": "Anthropic",
       "service": "Claude",
-      "planName": "Max 20x",
+      "planName": "Ultra",
       "category": "general_chat",
       "mainModel": "Anthropicの最新Claudeモデル（自動更新）",
       "priceMonthlyUsd": 200,
@@ -150,11 +150,11 @@
       "agentFeature": true,
       "apiIncluded": false,
       "teamPlanAvailable": true,
-      "usageNote": "Proの20倍の利用量枠。年払いは提供されず月払いのみ。",
+      "usageNote": "公式ページでは「週あたりProの10倍の利用量枠」と表記。年払いは提供されず月払いのみ。旧「Max 20x」から「Ultra」へ名称変更（価格は据え置き）。",
       "sourceUrl": "https://claude.com/pricing",
-      "checkedAt": "2026-10-11",
-      "note": "公式サイトの自動要約表示ではMax 5xと同額と誤表示される不具合があったため、複数の情報源（検索結果）を突き合わせて$200/月と判断。要最終確認。",
-      "descriptionJa": "Anthropicが提供する汎用AIチャットアシスタントの最上位プラン。Proの20倍の利用量枠を持つ。",
+      "checkedAt": "2026-12-11",
+      "note": "2026-12-11に公式サイト（claude.com/pricing）を直接取得して確認。公式ページ上の名称は「Ultra」（$200/月）。旧「Max 20x」。",
+      "descriptionJa": "Anthropicが提供する汎用AIチャットアシスタントの最上位プラン（旧名称「Max 20x」）。Proの10倍の週間利用量枠を持つ。",
       "popularityTier": 1
     },
     {
