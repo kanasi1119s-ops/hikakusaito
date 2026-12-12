@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased] - 2026-12-12
+
+### Added
+- ChatGPT Pro（$500ティア）を追加（151→152プラン）
+
+### Changed
+- Claudeのプラン名をMax 5x→Max、Max 20x→Ultra（旧Max 20x）に更新
+- 為替レートを161.34円/USDに更新、ChatGPT・Claude・Geminiの確認日を更新
+- お知らせに2件追加
+
 ## [Unreleased] - 2026-10-11
 
 ### Fixed
