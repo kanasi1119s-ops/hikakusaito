@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased] - 2026-12-13
+
+### Changed
+- Claudeの名称変更を反映（Max 5x→Max、Max 20x→Ultra。ID・価格は変更なし）。公式料金ページを直接確認
+- ChatGPT・Gemini・GitHub Copilotの主要プランを再確認し確認日を更新
+
+### Added
+- ChatGPT Pro $500ティア、ChatGPT Go、Google AI Plusを追加（151→154プラン）
+- お知らせ2件を追加
+
 ## [Unreleased] - 2026-10-11
 
 ### Fixed
