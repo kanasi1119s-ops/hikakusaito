@@ -1,5 +1,16 @@
 # Changelog
 
+## [Unreleased] - 2026-12-14
+
+### Added
+- ChatGPT「Pro（$500ティア）」を追加（151→152プラン）。お知らせにも掲載
+
+### Fixed
+- ChatGPT Pro（$200ティア）の利用量枠縮小（Plus比約20倍→約10倍）を反映
+- GitHub Copilot Proに含まれるAIクレジットの記載を月額料金と同額（$10相当）に修正
+- ChatGPT Plus/Pro $100、Gemini AI Pro/Ultra 2段階、GitHub Copilot Proを再確認し確認日を更新
+- 日本円換算の為替レートを更新（157.19→160.72円/USD、2026-12-07時点）
+
 ## [Unreleased] - 2026-10-11
 
 ### Fixed
