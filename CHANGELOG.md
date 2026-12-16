@@ -1,5 +1,12 @@
 # Changelog
 
+## [Unreleased] - 2026-12-16
+
+### Fixed
+- Notion Business（Notion AI込み）の料金を修正: 月払い$24／年払い$20（年額$240）。従来は$20を月払いとして掲載していた
+- Adobe Firefly Standard・Canva Pro・ElevenLabs Creator・Grammarly Proを再照合し確認日を更新（数値変更なし）
+- 2026-12-15までの日次ブランチ（未mainマージ）のうち最新の `claude/bold-ptolemy-rik6s4` を本ブランチへ統合（Claude表記変更・ChatGPT Pro $500追加）
+
 ## [Unreleased] - 2026-12-15
 
 ### Added

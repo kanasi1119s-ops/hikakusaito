@@ -1,5 +1,5 @@
 {
-  "dataUpdatedAt": "2026-12-15",
+  "dataUpdatedAt": "2026-12-16",
   "exchangeRate": {
     "jpyPerUsd": 162.06,
     "asOf": "2026-12-15",
@@ -1128,8 +1128,8 @@
       "teamPlanAvailable": true,
       "usageNote": "生成クレジット2,000/月付与。クレジット消費後は低速モードに切り替わる。",
       "sourceUrl": "https://www.adobe.com/products/firefly/plans.html",
-      "checkedAt": "2026-09-23",
-      "note": "年払い価格は情報源間で確認が取れず(期間限定の初年度30%オフ情報のみ確認)nullとした。無料プランはモデル・生成回数に制限あり。",
+      "checkedAt": "2026-12-16",
+      "note": "年払い価格は情報源間で確認が取れず(期間限定の初年度30%オフ情報のみ確認)nullとした。無料プランはモデル・生成回数に制限あり。 2026-12-16にWebSearch経由で複数の二次情報源を再照合（公式サイトへは環境制限で直接アクセス不可）。",
       "popularityTier": 1
     },
     {
@@ -1303,8 +1303,8 @@
       "teamPlanAvailable": true,
       "usageNote": "画像生成はMagic Media機能で月間の生成クレジット制限あり(具体的な上限数は公式に明示されていない)。個人1ユーザー向けライセンス。",
       "sourceUrl": "https://www.canva.com/pricing/",
-      "checkedAt": "2026-09-23",
-      "note": "Canva全体はデザインツールでありAI画像生成は一機能。近年複数回値上げされており、情報源間で旧価格($12.99等)が混在するため最新の$18/月表記を採用。",
+      "checkedAt": "2026-12-16",
+      "note": "Canva全体はデザインツールでありAI画像生成は一機能。近年複数回値上げされており、情報源間で旧価格($12.99等)が混在するため最新の$18/月表記を採用。 2026-12-16にWebSearch経由で複数の二次情報源を再照合（公式サイトへは環境制限で直接アクセス不可）。",
       "popularityTier": 1
     },
     {
@@ -1803,8 +1803,8 @@
       "teamPlanAvailable": true,
       "usageNote": "月121,000クレジット（文字数相当）、プロ音声クローニング機能を利用可能",
       "sourceUrl": "https://elevenlabs.io/pricing",
-      "checkedAt": "2026-09-23",
-      "note": "公式ページに直接アクセスできない環境のため、G2・costbench等複数の比較サイト記事の記載を突き合わせて確認。Conversational AI（音声エージェント）機能があるためagentFeatureをtrueとした。",
+      "checkedAt": "2026-12-16",
+      "note": "公式ページに直接アクセスできない環境のため、G2・costbench等複数の比較サイト記事の記載を突き合わせて確認。Conversational AI（音声エージェント）機能があるためagentFeatureをtrueとした。 2026-12-16にWebSearch経由で複数の二次情報源を再照合（公式サイトへは環境制限で直接アクセス不可）。",
       "popularityTier": 1
     },
     {
@@ -2253,8 +2253,8 @@
       "teamPlanAvailable": true,
       "usageNote": "月払い$30、四半期払い$20/月、年払い$12/月(年間$144一括)。2025年にプラン名がPremiumからProへ移行中。",
       "sourceUrl": "https://www.grammarly.com/plans",
-      "checkedAt": "2026-09-23",
-      "note": "公式サイトおよびdemandsage、costbench等の比較サイトを突き合わせ確認。",
+      "checkedAt": "2026-12-16",
+      "note": "公式サイトおよびdemandsage、costbench等の比較サイトを突き合わせ確認。 2026-12-16にWebSearch経由で複数の二次情報源を再照合（公式サイトへは環境制限で直接アクセス不可）。",
       "popularityTier": 1
     },
     {
@@ -2840,9 +2840,9 @@
       "category": "productivity_office",
       "descriptionJa": "ノート作成・ドキュメント管理・データベースを統合したワークスペースツールで、AI機能により文章生成・要約・検索補助などを行う。",
       "mainModel": null,
-      "priceMonthlyUsd": 20,
-      "priceAnnualMonthlyUsd": null,
-      "priceAnnualTotalUsd": null,
+      "priceMonthlyUsd": 24,
+      "priceAnnualMonthlyUsd": 20,
+      "priceAnnualTotalUsd": 240,
       "hasFreeTier": true,
       "webSearch": false,
       "deepResearch": false,
@@ -2853,8 +2853,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Free/Plusプランでも無料AI応答が一定数まで利用可。フルのNotion AIはBusinessプラン以上で利用可能。カスタムAIエージェントは別途メータード課金(1,000クレジットあたり$10、繰越不可)。",
       "sourceUrl": "https://www.notion.com/pricing",
-      "checkedAt": "2026-09-23",
-      "note": "2025年5月にAIアドオン単体販売が廃止されBusinessプランに統合。月額$20が月払い/年払いいずれの表示か複数情報源で確証が取れなかったため年払い額はnullとした。",
+      "checkedAt": "2026-12-16",
+      "note": "2025年5月にAIアドオン単体販売が廃止されBusinessプランに統合。2026-12-16に再照合し、年払い$20/席・月払い$24/席（公式料金ページ掲載の$20は年払い換算）と判断して修正。公開前にnotion.com/pricingでの目視確認を推奨。",
       "popularityTier": 1
     },
     {
