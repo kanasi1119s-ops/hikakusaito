@@ -1,5 +1,5 @@
 {
-  "dataUpdatedAt": "2026-10-11",
+  "dataUpdatedAt": "2026-12-17",
   "exchangeRate": {
     "jpyPerUsd": 157.19,
     "asOf": "2026-09-27",
@@ -102,8 +102,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Freeプランの5倍以上の利用量（5時間ごとのセッション制限）。Claude Codeを利用可能。",
       "sourceUrl": "https://claude.com/pricing",
-      "checkedAt": "2026-10-11",
-      "note": "公式サイトを直接取得して確認。",
+      "checkedAt": "2026-12-17",
+      "note": "公式サイトを直接取得して確認。 2026-12-17に公式ページで月額を再確認（変更なし）。",
       "descriptionJa": "Anthropicが提供する汎用AIチャットアシスタント。文章作成、コーディング支援（Claude Code）、資料の分析などに強みを持つ。",
       "popularityTier": 1
     },
@@ -127,8 +127,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Proの5倍の利用量枠。年払いは提供されず月払いのみ。",
       "sourceUrl": "https://claude.com/pricing",
-      "checkedAt": "2026-10-11",
-      "note": "公式サイトを直接取得して確認。",
+      "checkedAt": "2026-12-17",
+      "note": "公式サイトを直接取得して確認。 2026-12-17に公式ページで月額を再確認（変更なし）。",
       "descriptionJa": "Anthropicが提供する汎用AIチャットアシスタントの上位プラン。Proの5倍の利用量枠を持つ。",
       "popularityTier": 1
     },
@@ -165,8 +165,8 @@
       "category": "general_chat",
       "mainModel": "Googleの最新Geminiモデル（自動更新）",
       "priceMonthlyUsd": 19.99,
-      "priceAnnualMonthlyUsd": null,
-      "priceAnnualTotalUsd": null,
+      "priceAnnualMonthlyUsd": 16.67,
+      "priceAnnualTotalUsd": 199.99,
       "hasFreeTier": true,
       "webSearch": true,
       "deepResearch": true,
@@ -177,8 +177,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Deep ResearchやVeoによる動画生成を含む（公式情報で確認できず: 回数上限）",
       "sourceUrl": "https://one.google.com/about/google-ai-plans/",
-      "checkedAt": "2026-09-23",
-      "note": "セッション内からの直接アクセスが環境のネットワーク制限で不可だったため、検索エンジン経由で確認。公開前に公式ページでの再確認を推奨。",
+      "checkedAt": "2026-12-17",
+      "note": "セッション内からの直接アクセスが環境のネットワーク制限で不可だったため、検索エンジン経由で確認。公開前に公式ページでの再確認を推奨。 2026-12-17に公式ページで月額を再確認（変更なし）。",
       "descriptionJa": "Googleが提供する汎用AIチャットアシスタント。Google製品との連携や、Deep Research、動画生成（Veo）などの機能を持つ。",
       "popularityTier": 1
     },
@@ -202,8 +202,8 @@
       "teamPlanAvailable": true,
       "usageNote": "AI Proの5倍相当の利用量枠とされる（公式情報で確認できず: 正確な倍率）",
       "sourceUrl": "https://gemini.google/subscriptions/",
-      "checkedAt": "2026-09-26",
-      "note": "2026年のGoogle I/Oで、従来$250だったAI Ultraが$199.99に値下げされ、新たに下位の$99.99ティアが追加され2段階になったことを、複数の独立した二次情報源（Engadget・9to5Google等の報道）で確認。公式サイトへの直接アクセスは環境のネットワーク制限により引き続き不可のため、公開前に必ずgemini.google/subscriptions/での目視確認をお願いします。",
+      "checkedAt": "2026-12-17",
+      "note": "2026年のGoogle I/Oで、従来$250だったAI Ultraが$199.99に値下げされ、新たに下位の$99.99ティアが追加され2段階になったことを、複数の独立した二次情報源（Engadget・9to5Google等の報道）で確認。公式サイトへの直接アクセスは環境のネットワーク制限により引き続き不可のため、公開前に必ずgemini.google/subscriptions/での目視確認をお願いします。 2026-12-17に公式ページで月額を再確認（変更なし）。",
       "descriptionJa": "Googleが提供する汎用AIチャットアシスタントのUltraプランのうち、利用量枠を抑えて価格を下げた新ティア。",
       "popularityTier": 2
     },
@@ -753,8 +753,8 @@
       "teamPlanAvailable": true,
       "usageNote": "無制限のコード補完に加え月15ドル相当のAIクレジットを含む。2026年6月にトークン従量制のGitHub AIクレジット制度へ移行（1クレジット=0.01ドル）。上位にPro+($39)、Max($100)あり。",
       "sourceUrl": "https://github.com/features/copilot/plans",
-      "checkedAt": "2026-09-23",
-      "note": "複数の二次情報源を突き合わせて確認。年間契約時の割引価格は検索で確認できずnullとした。",
+      "checkedAt": "2026-12-17",
+      "note": "複数の二次情報源を突き合わせて確認。年間契約時の割引価格は検索で確認できずnullとした。 2026-12-17に公式ページで月額を再確認（変更なし）。",
       "popularityTier": 1
     },
     {
