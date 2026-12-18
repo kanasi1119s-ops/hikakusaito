@@ -1,5 +1,5 @@
 {
-  "dataUpdatedAt": "2026-12-16",
+  "dataUpdatedAt": "2026-12-18",
   "exchangeRate": {
     "jpyPerUsd": 162.06,
     "asOf": "2026-12-15",
@@ -127,8 +127,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Freeプランの5倍以上の利用量（5時間ごとのセッション制限）。Claude Codeを利用可能。",
       "sourceUrl": "https://claude.com/pricing",
-      "checkedAt": "2026-12-15",
-      "note": "公式サイト(claude.com/pricing)を直接取得して再確認（2026-12-15）。価格変更なし。",
+      "checkedAt": "2026-12-18",
+      "note": "2026-12-18にclaude.com/pricingへ直接アクセスし、Pro $20（月払い）/$17相当（年払い$200一括）、Max $100、Ultra $200（Max/Ultraは月払いのみ）を公式ページ上で確認。数値変更なし。",
       "descriptionJa": "Anthropicが提供する汎用AIチャットアシスタント。文章作成、コーディング支援（Claude Code）、資料の分析などに強みを持つ。",
       "popularityTier": 1
     },
@@ -152,8 +152,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Proの5倍の利用量（5時間ごと・週ごと）。月額$100のAPIクレジット付き。年払いなし、月払いのみ。",
       "sourceUrl": "https://claude.com/pricing",
-      "checkedAt": "2026-12-15",
-      "note": "公式サイトを直接取得して再確認（2026-12-15）。公式表記は「Max」（旧称Max 5x）。価格変更なし。",
+      "checkedAt": "2026-12-18",
+      "note": "2026-12-18にclaude.com/pricingへ直接アクセスし、Pro $20（月払い）/$17相当（年払い$200一括）、Max $100、Ultra $200（Max/Ultraは月払いのみ）を公式ページ上で確認。数値変更なし。",
       "descriptionJa": "Anthropicが提供する汎用AIチャットアシスタントの上位プラン（旧称Max 5x）。Proの5倍の利用量枠を持つ。",
       "popularityTier": 1
     },
@@ -177,8 +177,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Proの10倍の週間利用量。確認済みアカウントは5時間制限なし。月額$200のAPIクレジット付き。年払いなし、月払いのみ。",
       "sourceUrl": "https://claude.com/pricing",
-      "checkedAt": "2026-12-15",
-      "note": "公式サイトを直接取得して再確認（2026-12-15）。公式表記が「Ultra」に変更され、利用量は「Pro比10倍（週間）」と表記。旧称Max 20x（Pro比20倍）から枠の表記が変わっているため、旧データと単純比較しないこと。価格は$200で変更なし。",
+      "checkedAt": "2026-12-18",
+      "note": "2026-12-18にclaude.com/pricingへ直接アクセスし、Pro $20（月払い）/$17相当（年払い$200一括）、Max $100、Ultra $200（Max/Ultraは月払いのみ）を公式ページ上で確認。数値変更なし。",
       "descriptionJa": "Anthropicが提供する汎用AIチャットアシスタントの最上位プラン（旧称Max 20x）。Maxよりも多いAPIクレジットが付く。",
       "popularityTier": 1
     },
@@ -190,8 +190,8 @@
       "category": "general_chat",
       "mainModel": "Googleの最新Geminiモデル（自動更新）",
       "priceMonthlyUsd": 19.99,
-      "priceAnnualMonthlyUsd": null,
-      "priceAnnualTotalUsd": null,
+      "priceAnnualMonthlyUsd": 16.67,
+      "priceAnnualTotalUsd": 199.99,
       "hasFreeTier": true,
       "webSearch": true,
       "deepResearch": true,
@@ -202,8 +202,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Deep ResearchやVeoによる動画生成を含む（公式情報で確認できず: 回数上限）",
       "sourceUrl": "https://one.google.com/about/google-ai-plans/",
-      "checkedAt": "2026-12-15",
-      "note": "公式サイトへ直接アクセスできないため、複数の二次情報源（2026-12-15時点）で再確認。公開前に公式ページでの目視確認を推奨。価格に変更なし。",
+      "checkedAt": "2026-12-18",
+      "note": "2026-12-18にone.google.comの公式プラン紹介ページへ直接アクセスし、月払い$19.99・年払い$199.99を確認（年払い額を新規に記録）。米国価格。",
       "descriptionJa": "Googleが提供する汎用AIチャットアシスタント。Google製品との連携や、Deep Research、動画生成（Veo）などの機能を持つ。",
       "popularityTier": 1
     },
@@ -226,9 +226,9 @@
       "apiIncluded": false,
       "teamPlanAvailable": true,
       "usageNote": "AI Proの5倍相当の利用量枠とされる（公式情報で確認できず: 正確な倍率）",
-      "sourceUrl": "https://gemini.google/subscriptions/",
-      "checkedAt": "2026-12-15",
-      "note": "公式サイトへ直接アクセスできないため、複数の二次情報源（2026-12-15時点）で再確認。公開前に公式ページでの目視確認を推奨。価格に変更なし。",
+      "sourceUrl": "https://one.google.com/about/google-ai-plans/",
+      "checkedAt": "2026-12-18",
+      "note": "2026-12-18にone.google.comの公式プラン紹介ページで、Ultraバンドルが$99.99/月（月払いのみ）と表示されていることを確認。米国価格。倍率等の詳細は公式ページの静的HTMLでは確認できず。",
       "descriptionJa": "Googleが提供する汎用AIチャットアシスタントのUltraプランのうち、利用量枠を抑えて価格を下げた新ティア。",
       "popularityTier": 2
     },
@@ -328,7 +328,7 @@
       "usageNote": "無料プランより拡大した利用量枠。DeepSearch機能を含む。",
       "sourceUrl": "https://x.ai/pricing",
       "checkedAt": "2026-09-23",
-      "note": "セッション内からの直接アクセスが環境のネットワーク制限で不可だったため、検索エンジン経由で確認。SuperGrok Lite($10)やSuperGrok Plus($100)等、本サイトに未掲載のプランもある。公開前に公式ページでの再確認を推奨。",
+      "note": "セッション内からの直接アクセスが環境のネットワーク制限で不可だったため、検索エンジン経由で確認。SuperGrok Lite($10)やSuperGrok Plus($100)等、本サイトに未掲載のプランもある。公開前に公式ページでの再確認を推奨。 【2026-12-18追記】第三者情報で2026年10月12日にX Subscriptionへ再編され旧SuperGrok($30)は新規受付終了との報告あり。新ラインナップは情報源間で食い違い。公式未確認のため要手動確認。",
       "descriptionJa": "xAIが提供する汎用AIチャットアシスタント。X（旧Twitter）と連携した最新情報の検索などに強みを持つ。",
       "popularityTier": 2
     },
@@ -353,7 +353,7 @@
       "usageNote": "最上位の利用量枠。複数エージェントによる並列処理機能を含むとされる。",
       "sourceUrl": "https://x.ai/pricing",
       "checkedAt": "2026-09-23",
-      "note": "セッション内からの直接アクセスが環境のネットワーク制限で不可だったため、検索エンジン経由で確認。公開前に公式ページでの再確認を推奨。",
+      "note": "セッション内からの直接アクセスが環境のネットワーク制限で不可だったため、検索エンジン経由で確認。公開前に公式ページでの再確認を推奨。 【2026-12-18追記】SuperGrokと同様の再編の影響を受けている可能性あり。要手動確認。",
       "descriptionJa": "xAIが提供する汎用AIチャットアシスタントの最上位プラン。複数エージェントによる並列処理などに対応する。",
       "popularityTier": 2
     },
@@ -929,7 +929,7 @@
       "usageNote": "旧来の個人向け$20 Premiumプランは新規販売終了し、実質的なエントリーの有料プランはユーザーあたり$30/月のTeamプラン。クレジットは65日で失効。上位にBusiness($100/ユーザー)あり。",
       "sourceUrl": "https://vercel.com/blog/updated-v0-pricing",
       "checkedAt": "2026-09-23",
-      "note": "個人専用の低価格プランは2026年時点で存在せず、Teamプランが個人利用でも選べる最安の有料プランである点に留意。",
+      "note": "個人専用の低価格プランは2026年時点で存在せず、Teamプランが個人利用でも選べる最安の有料プランである点に留意。 【2026-12-18追記】第三者情報でTeamプランが2026年7月にPlusへ改称されたとの報告あり（価格$30/ユーザーは同じ）。公式未確認のため名称は据え置き。公開前に要確認。",
       "popularityTier": 3
     },
     {
@@ -1354,7 +1354,7 @@
       "usageNote": "無料プランは24時間ごとに背景除去20回等の上限あり。有料プランは高解像度出力やアップスケール等の制限緩和。",
       "sourceUrl": "https://clipdrop.co/pricing",
       "checkedAt": "2026-09-23",
-      "note": "情報源によって価格表記(USD $9 vs EUR €15)に差異があり、地域による通貨差の可能性。年払いオプションの有無は確認できずnullとした。",
+      "note": "情報源によって価格表記(USD $9 vs EUR €15)に差異があり、地域による通貨差の可能性。年払いオプションの有無は確認できずnullとした。 【2026-12-18追記】公式ページでPro価格を取得できず、第三者情報も$9/$7/$15と食い違う。数値は据え置き。",
       "popularityTier": 3
     },
     {
@@ -1579,7 +1579,7 @@
       "usageNote": "クレジット制で動画の長さ・解像度により消費量が変動。初回割引や自動更新時の実質価格が公称価格と異なる場合がある。",
       "sourceUrl": "https://kling.ai/app/membership/membership-plan",
       "checkedAt": "2026-09-23",
-      "note": "価格体系が初月割引・更新価格・年払いで複雑なため、複数の比較記事を突き合わせて確認。実勢価格は変動する可能性がある。",
+      "note": "価格体系が初月割引・更新価格・年払いで複雑なため、複数の比較記事を突き合わせて確認。実勢価格は変動する可能性がある。 【2026-12-18追記】第三者情報で月$10・年払い約$79.2と概ね一致するが公式未確認。要確認。",
       "popularityTier": 2
     },
     {
@@ -1640,9 +1640,9 @@
       "category": "video_generation",
       "descriptionJa": "テキストプロンプトからナレーション付き動画を自動生成できるAI動画作成サービス。",
       "mainModel": "複数のAI動画・音声生成モデルを統合利用",
-      "priceMonthlyUsd": 35,
-      "priceAnnualMonthlyUsd": 17,
-      "priceAnnualTotalUsd": 200,
+      "priceMonthlyUsd": 60,
+      "priceAnnualMonthlyUsd": 30,
+      "priceAnnualTotalUsd": 360,
       "hasFreeTier": true,
       "webSearch": null,
       "deepResearch": null,
@@ -1653,15 +1653,15 @@
       "teamPlanAvailable": true,
       "usageNote": "月80クレジット付与、AIアバター4種・ストレージ20GB付帯。",
       "sourceUrl": "https://invideo.io/pricing/",
-      "checkedAt": "2026-09-23",
-      "note": "情報源間で月額$35〜$100など表記のばらつきが大きかったため、公式pricingページに近いとみられる数値($35/月払い、年払い$17/月)を採用。確度は中程度。",
+      "checkedAt": "2026-12-18",
+      "note": "情報源間で月額$35〜$100など表記のばらつきが大きかったため、公式pricingページに近いとみられる数値($35/月払い、年払い$17/月)を採用。確度は中程度。 【2026-12-18更新】invideo.io/pricingでPlusが月払い$60・年払い月$30（年$360）と表示。第三者情報ではPlus年払い月$24とするものもあり。最安プランはStarter（月$20）に変わっている。公開前に要目視確認。",
       "popularityTier": 3
     },
     {
       "id": "elai-io-basic",
       "company": "Elai.io",
       "service": "Elai.io",
-      "planName": "Basic",
+      "planName": "Creator",
       "category": "video_generation",
       "descriptionJa": "テキストからAIアバターによるナレーション動画を自動生成できるAI動画生成サービス。",
       "mainModel": "独自のAIアバター生成モデル",
@@ -1678,8 +1678,8 @@
       "teamPlanAvailable": true,
       "usageNote": "月15分までの動画生成。永続無料プランはなく、無料トライアルのみ。",
       "sourceUrl": "https://elai.io/pricing",
-      "checkedAt": "2026-09-23",
-      "note": "月払い価格に$23〜$29の表記ゆれが情報源間で見られたため、年払い$23・月払い$29の組み合わせを採用。",
+      "checkedAt": "2026-12-18",
+      "note": "2026-12-18にelai.io/pricingで価格（月$29・年払い月$23・年$276）が現行値と一致することを確認。プラン名のみBasicからCreatorに変更されていたため反映。",
       "popularityTier": 3
     },
     {
@@ -1929,7 +1929,7 @@
       "usageNote": "月250,000文字、インスタントボイスクローン10個まで",
       "sourceUrl": "https://play.ht/pricing",
       "checkedAt": "2026-09-23",
-      "note": "情報源間で月額（$19表記と$39表記）に差異があり、機能内容（25万文字・クローン10個）が一致する$39を採用。年払い額は情報源間で数値が一致せずnullとした。",
+      "note": "情報源間で月額（$19表記と$39表記）に差異があり、機能内容（25万文字・クローン10個）が一致する$39を採用。年払い額は情報源間で数値が一致せずnullとした。 【2026-12-18追記】Creator月$39は複数情報源で一致するが年払いは$24〜31と不一致。Meta買収後のサービス終了報道もあり、提供継続を要確認。",
       "popularityTier": 3
     },
     {
@@ -1954,7 +1954,7 @@
       "usageNote": "月250ダウンロード、プロジェクト5件、音声アバター24種類",
       "sourceUrl": "https://wellsaidlabs.com/pricing",
       "checkedAt": "2026-09-23",
-      "note": "情報源間でプラン名・価格（$44〜$49 / $89〜$99等）に差異があり、複数ソースで一致した$49（月払い）・$44（年払い月換算）を採用。無料プランはなくトライアルのみのためhasFreeTierはfalseとした。 【2026-11-25追記】Makerプランは2026年7月以降に改定され廃止された可能性を示す情報あり（Starter $10・Pro $33等の新体系）。公式ページでの確認ができていないため、公開前に要再確認。",
+      "note": "情報源間でプラン名・価格（$44〜$49 / $89〜$99等）に差異があり、複数ソースで一致した$49（月払い）・$44（年払い月換算）を採用。無料プランはなくトライアルのみのためhasFreeTierはfalseとした。 【2026-11-25追記】Makerプランは2026年7月以降に改定され廃止された可能性を示す情報あり（Starter $10・Pro $33等の新体系）。公式ページでの確認ができていないため、公開前に要再確認。 【2026-12-18追記】ヘルプセンター等でMaker月$49・年払い月$44と既存値に一致（信頼度: 中）。",
       "popularityTier": 3
     },
     {
@@ -1979,7 +1979,7 @@
       "usageNote": "月2時間分の音声生成、ストレージ30GB、無制限ダウンロード",
       "sourceUrl": "https://lovo.ai/pricing",
       "checkedAt": "2026-09-23",
-      "note": "情報源間で価格（$24〜$29）に差異があり、公式ページ由来と見られる$24を採用。永続無料プランはなく14日間トライアルのみのためhasFreeTierはfalseとした。年払い額は確認できずnull。",
+      "note": "情報源間で価格（$24〜$29）に差異があり、公式ページ由来と見られる$24を採用。永続無料プランはなく14日間トライアルのみのためhasFreeTierはfalseとした。年払い額は確認できずnull。 【2026-12-18追記】公式の検索スニペットでBasicは年払い月$24（年$288）表記。掲載の月額$24は年払い基準の可能性があり、月払い価格は未確認。要確認。",
       "popularityTier": 3
     },
     {
@@ -2054,7 +2054,7 @@
       "usageNote": "ボイスライブラリ200種類以上・コミュニティボイス30万種以上、サウンドボード無制限、VoiceLabでのカスタム音声作成",
       "sourceUrl": "https://www.voicemod.net/pricing/",
       "checkedAt": "2026-09-23",
-      "note": "情報源間で月額表記（$10〜$14.99）に差異があり、月額・年額が整合する$14.99/$99.99の組み合わせを採用。買い切り（Lifetime）プランも別途存在するが対象外とした。",
+      "note": "情報源間で月額表記（$10〜$14.99）に差異があり、月額・年額が整合する$14.99/$99.99の組み合わせを採用。買い切り（Lifetime）プランも別途存在するが対象外とした。 【2026-12-18追記】公式ページから価格を確認できず、第三者情報も月$8〜$12とばらつく。数値は据え置き。",
       "popularityTier": 3
     },
     {
@@ -2811,11 +2811,11 @@
       "id": "supernormal-pro",
       "company": "Supernormal",
       "service": "Supernormal",
-      "planName": "Pro",
+      "planName": "Team",
       "category": "meeting_transcription",
       "descriptionJa": "オンライン会議の録画・文字起こしとAIによる議事録・要約作成を行うクレジット制のミーティングノートツール。",
       "mainModel": "生成AIによる会議要約・議事録作成",
-      "priceMonthlyUsd": 18,
+      "priceMonthlyUsd": 20,
       "priceAnnualMonthlyUsd": null,
       "priceAnnualTotalUsd": null,
       "hasFreeTier": true,
@@ -2828,8 +2828,8 @@
       "teamPlanAvailable": true,
       "usageNote": "2026年時点でシート課金からクレジット課金制へ移行中。無料(Starter)プランは月15クレジット。2026年4月頃から新料金体系への移行がアナウンスされており、情報源間で金額(Pro $16〜18/月など)にばらつきがあるため参考値。",
       "sourceUrl": "https://www.supernormal.com/pricing",
-      "checkedAt": "2026-09-23",
-      "note": "公式pricingページ(supernormal.com/pricing)および公式ヘルプセンター(help.supernormal.com)の情報が新旧混在しており、複数の二次情報源を突き合わせたが金額に揺れがあるため要再確認。",
+      "checkedAt": "2026-12-18",
+      "note": "2026-12-18にsupernormal.com/pricingで、2026年4月の新料金体系により有料プランがTeam月$20（Business $40）になり旧Pro $18は廃止との情報を確認（信頼度: 中）。年払い価格は確認できず。公開前に目視確認を推奨。",
       "popularityTier": 3
     },
     {
@@ -3166,8 +3166,8 @@
       "descriptionJa": "テキストプロンプトからプレゼンテーション、ドキュメント、簡易Webページを自動生成できるAIデザインツール。",
       "mainModel": "テキスト生成AIと画像生成AIを組み合わせた独自エンジン",
       "priceMonthlyUsd": 25,
-      "priceAnnualMonthlyUsd": 20,
-      "priceAnnualTotalUsd": 240,
+      "priceAnnualMonthlyUsd": 18,
+      "priceAnnualTotalUsd": 216,
       "hasFreeTier": true,
       "webSearch": false,
       "deepResearch": false,
@@ -3178,8 +3178,8 @@
       "teamPlanAvailable": true,
       "usageNote": "無料プランはAIクレジット400を一度に付与。Proはクレジット上限を実質撤廃。上位のUltraプラン（$100/月、年払い設定なし）はカード数上限拡大や高度な画像モデルに対応。",
       "sourceUrl": "https://gamma.app/pricing",
-      "checkedAt": "2026-09-23",
-      "note": "複数の比較サイト・公式ヘルプページを突き合わせたが、Pro月額を$18とする情報源も存在するなど表記に差異あり。年払い割引構造が明確な情報を優先採用した。 【2026-11-25追記】年払いの月換算を$18とする情報が複数あり（月払い$25は一致）。公式ページ未確認のため、公開前に要再確認。",
+      "checkedAt": "2026-12-18",
+      "note": "2026-12-18に複数の第三者情報（2026年10月31日付レビュー等）でPro月$25・年払い月$18（年$216）と一致を確認し、年払いを修正。公式ページは403で未確認のため公開前に目視確認を推奨。",
       "popularityTier": 2
     },
     {
@@ -3204,7 +3204,7 @@
       "usageNote": "無料プランはAIクレジット500付与。Proは無制限AIクレジット、カスタムロゴ、PDF書き出し、ブランディング非表示などが可能。Enterpriseは$40/ユーザー/月。",
       "sourceUrl": "https://tome.app/pricing",
       "checkedAt": "2026-09-23",
-      "note": "公式ページに直接アクセスできず、比較サイト複数（Capterra、costbench等）を突き合わせた。月額表記が$10〜$16と情報源で分かれており、年払い額は情報不足のためnullとした。",
+      "note": "公式ページに直接アクセスできず、比較サイト複数（Capterra、costbench等）を突き合わせた。月額表記が$10〜$16と情報源で分かれており、年払い額は情報不足のためnullとした。 【2026-12-18追記】tome.appが404で、第三者情報ではAIプレゼン製品は2025年に終了したとの報告あり。価格・提供継続を確認できないため、掲載継続の可否を要判断。",
       "popularityTier": 3
     },
     {
@@ -3279,7 +3279,7 @@
       "usageNote": "Plusは1名利用の個人向けプランでAIクレジットは月500（年払いは年6000）付与。Team/Businessプランは複数名利用可能で上位クレジット付与。",
       "sourceUrl": "https://pitch.com/pricing",
       "checkedAt": "2026-09-23",
-      "note": "公式ヘルプに「年払いは月払いから約17%割引」との記載があり、そこから年払い額を算出した推定値。",
+      "note": "公式ヘルプに「年払いは月払いから約17%割引」との記載があり、そこから年払い額を算出した推定値。 【2026-12-18追記】公式ページはUSDでなく年払い月€10と表示。USD換算は確認できず。",
       "popularityTier": 3
     },
     {
@@ -3304,7 +3304,7 @@
       "usageNote": "Premiumは分析機能や優先サポートを含む上位個人プラン。Teamsプランは$39/ユーザー/月。",
       "sourceUrl": "https://prezi.com/pricing/",
       "checkedAt": "2026-09-23",
-      "note": "情報源間で請求サイクル（月払い/年払い）の記載が一致しなかったため、確認できた金額のみ月額として記載し、年払い額はnullとした。",
+      "note": "情報源間で請求サイクル（月払い/年払い）の記載が一致しなかったため、確認できた金額のみ月額として記載し、年払い額はnullとした。 【2026-12-18追記】PricingSaaSの単独情報で2026年11月に値上げ（Premium年払い月$29→$37）との報告あり。単一情報源のため数値は据え置き。要確認。",
       "popularityTier": 3
     },
     {
@@ -3504,7 +3504,7 @@
       "usageNote": "無料プランは月20検索。Proは無制限のPro検索+月15回のDeep Search。上位Deepプラン($45/月)は月200件のDeep Search。学生・教員・臨床医は最大40%割引。",
       "sourceUrl": "https://consensus.app/pricing/",
       "checkedAt": "2026-09-23",
-      "note": "公式ドメイン(consensus.app, help.consensus.app)がリスティングに出現したためこれを採用。第三者サイトには「Premium $8.99/月」という異なる情報もあった。",
+      "note": "公式ドメイン(consensus.app, help.consensus.app)がリスティングに出現したためこれを採用。第三者サイトには「Premium $8.99/月」という異なる情報もあった。 【2026-12-18追記】公式ページは価格非表示。第三者情報はPro月$20が多数派だが一部に矛盾あり。数値は据え置き。",
       "popularityTier": 3
     },
     {
@@ -3806,6 +3806,56 @@
       "checkedAt": "2026-09-23",
       "note": "公式ドメインの料金ページURLは検索結果リスティングに直接出現しなかったため推定で記載。",
       "popularityTier": 3
+    },
+    {
+      "id": "chatgpt-go",
+      "company": "OpenAI",
+      "service": "ChatGPT",
+      "planName": "Go",
+      "category": "general_chat",
+      "mainModel": "OpenAIの軽量モデル（自動更新）",
+      "priceMonthlyUsd": 8,
+      "priceAnnualMonthlyUsd": null,
+      "priceAnnualTotalUsd": null,
+      "hasFreeTier": true,
+      "webSearch": true,
+      "deepResearch": null,
+      "imageGeneration": null,
+      "videoGeneration": null,
+      "agentFeature": null,
+      "apiIncluded": false,
+      "teamPlanAvailable": null,
+      "usageNote": "公式情報で確認できず: 利用量上限の詳細",
+      "sourceUrl": "https://openai.com/index/introducing-chatgpt-go",
+      "checkedAt": "2026-12-18",
+      "note": "2026-11-26および2026-12-18にWebSearchでOpenAI公式の発表記事（月額$8）を確認。直接アクセスは環境制限で不可。Free/Goは広告表示ありと報じられている。機能の細部は未確認のため—（未確認）表示。公開前に公式ページで再確認を推奨。",
+      "descriptionJa": "OpenAIが提供する低価格帯のChatGPTプラン。Plusより安価で、Freeより利用量枠が広い。広告つき。",
+      "popularityTier": 1
+    },
+    {
+      "id": "gemini-ai-plus",
+      "company": "Google",
+      "service": "Gemini",
+      "planName": "Google AI Plus",
+      "category": "general_chat",
+      "mainModel": "Googleの最新Geminiモデル（自動更新）",
+      "priceMonthlyUsd": 7.99,
+      "priceAnnualMonthlyUsd": null,
+      "priceAnnualTotalUsd": null,
+      "hasFreeTier": true,
+      "webSearch": null,
+      "deepResearch": null,
+      "imageGeneration": null,
+      "videoGeneration": null,
+      "agentFeature": null,
+      "apiIncluded": false,
+      "teamPlanAvailable": null,
+      "usageNote": "400GBストレージ付き。Gmail内のGemini利用など（公式ページ掲載）。公式情報で確認できず: 利用量上限の詳細",
+      "sourceUrl": "https://one.google.com/about/google-ai-plans/",
+      "checkedAt": "2026-12-18",
+      "note": "2026-11-26・2026-12-18のWebSearchで二次情報（月額$7.99）を確認。2026-12-18に公式プラン紹介ページへ直接アクセスしたが、Plus（400GBストレージ）の掲載は確認できた一方、価格は動的表示のため取得できず。公開前に公式ページでの目視確認が必要。",
+      "descriptionJa": "Googleが提供する低価格帯のAIプラン。AI Proの下位にあたる。",
+      "popularityTier": 1
     }
   ]
 }

@@ -18,6 +18,17 @@
 ### Fixed
 - 主要10プランの確認日を2026-12-15に更新、為替レートを162.06円/USDに更新（確認日が90日に達する前の鮮度維持）
 
+## [Unreleased] - 2026-12-18
+
+### Added
+- ChatGPT Go（$8）とGoogle AI Plus（$7.99）を追加（152→154プラン）
+- アフィリエイトリンク用の「PR」表記つき受け皿（`AffiliateLink`、実リンク未設定の間は何も表示されない）を統合
+
+### Fixed
+- Google AI Proの年払い額（$199.99）を公式ページで確認し追記、Claude 3プランを公式ページで再確認（数値変更なし）
+- Elai.ioのプラン名（Creator）、Gamma Proの年払い（月$18）、InVideo AI Plusの料金（月$60・年払い月$30）、Supernormal（Team $20）を更新
+- zodを4.6.7へ更新（本番依存の脆弱性0件）
+
 ## [Unreleased] - 2026-10-11
 
 ### Fixed
