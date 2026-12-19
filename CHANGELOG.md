@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased] - 2026-12-19
+
+### Fixed
+- Claude上位プランの名称変更（Max 5x→Max、Max 20x→Ultra）を反映。主要9プランの確認日を更新
+
 ## [Unreleased] - 2026-10-11
 
 ### Fixed
