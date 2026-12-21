@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased] - 2026-12-21
+
+### Fixed
+- 公式ページで料金を再確認できた8プラン（GitHub Copilot Pro・Midjourney Standard・Google AI Pro・Claude Pro/Max 5x・ElevenLabs Creator・Notion Business・Adobe Firefly Standard）の確認日を更新（数値変更なし）。ChatGPT・Canva・Grammarly・Microsoft 365は公式ページを取得できず/金額の内訳が判別できず未更新
+
 ## [Unreleased] - 2026-10-11
 
 ### Fixed

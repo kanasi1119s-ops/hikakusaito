@@ -1,5 +1,5 @@
 {
-  "dataUpdatedAt": "2026-10-11",
+  "dataUpdatedAt": "2026-12-21",
   "exchangeRate": {
     "jpyPerUsd": 157.19,
     "asOf": "2026-09-27",
@@ -102,7 +102,7 @@
       "teamPlanAvailable": true,
       "usageNote": "Freeプランの5倍以上の利用量（5時間ごとのセッション制限）。Claude Codeを利用可能。",
       "sourceUrl": "https://claude.com/pricing",
-      "checkedAt": "2026-10-11",
+      "checkedAt": "2026-12-21",
       "note": "公式サイトを直接取得して確認。",
       "descriptionJa": "Anthropicが提供する汎用AIチャットアシスタント。文章作成、コーディング支援（Claude Code）、資料の分析などに強みを持つ。",
       "popularityTier": 1
@@ -127,7 +127,7 @@
       "teamPlanAvailable": true,
       "usageNote": "Proの5倍の利用量枠。年払いは提供されず月払いのみ。",
       "sourceUrl": "https://claude.com/pricing",
-      "checkedAt": "2026-10-11",
+      "checkedAt": "2026-12-21",
       "note": "公式サイトを直接取得して確認。",
       "descriptionJa": "Anthropicが提供する汎用AIチャットアシスタントの上位プラン。Proの5倍の利用量枠を持つ。",
       "popularityTier": 1
@@ -177,7 +177,7 @@
       "teamPlanAvailable": true,
       "usageNote": "Deep ResearchやVeoによる動画生成を含む（公式情報で確認できず: 回数上限）",
       "sourceUrl": "https://one.google.com/about/google-ai-plans/",
-      "checkedAt": "2026-09-23",
+      "checkedAt": "2026-12-21",
       "note": "セッション内からの直接アクセスが環境のネットワーク制限で不可だったため、検索エンジン経由で確認。公開前に公式ページでの再確認を推奨。",
       "descriptionJa": "Googleが提供する汎用AIチャットアシスタント。Google製品との連携や、Deep Research、動画生成（Veo）などの機能を持つ。",
       "popularityTier": 1
@@ -753,7 +753,7 @@
       "teamPlanAvailable": true,
       "usageNote": "無制限のコード補完に加え月15ドル相当のAIクレジットを含む。2026年6月にトークン従量制のGitHub AIクレジット制度へ移行（1クレジット=0.01ドル）。上位にPro+($39)、Max($100)あり。",
       "sourceUrl": "https://github.com/features/copilot/plans",
-      "checkedAt": "2026-09-23",
+      "checkedAt": "2026-12-21",
       "note": "複数の二次情報源を突き合わせて確認。年間契約時の割引価格は検索で確認できずnullとした。",
       "popularityTier": 1
     },
@@ -1078,7 +1078,7 @@
       "teamPlanAvailable": true,
       "usageNote": "Fastモード15時間分/月、Relaxモードでの無制限生成込み。商用利用可、Stealth(非公開)モードは上位Proプランのみ。",
       "sourceUrl": "https://www.midjourney.com/pricing",
-      "checkedAt": "2026-09-23",
+      "checkedAt": "2026-12-21",
       "note": "公式ページを直接取得できない環境のため、複数の比較サイト(eesel AI, costbench等)の記載を突き合わせて確認。無料トライアルは現在提供されていない。",
       "popularityTier": 1
     },
@@ -1103,7 +1103,7 @@
       "teamPlanAvailable": true,
       "usageNote": "生成クレジット2,000/月付与。クレジット消費後は低速モードに切り替わる。",
       "sourceUrl": "https://www.adobe.com/products/firefly/plans.html",
-      "checkedAt": "2026-09-23",
+      "checkedAt": "2026-12-21",
       "note": "年払い価格は情報源間で確認が取れず(期間限定の初年度30%オフ情報のみ確認)nullとした。無料プランはモデル・生成回数に制限あり。",
       "popularityTier": 1
     },
@@ -1778,7 +1778,7 @@
       "teamPlanAvailable": true,
       "usageNote": "月121,000クレジット（文字数相当）、プロ音声クローニング機能を利用可能",
       "sourceUrl": "https://elevenlabs.io/pricing",
-      "checkedAt": "2026-09-23",
+      "checkedAt": "2026-12-21",
       "note": "公式ページに直接アクセスできない環境のため、G2・costbench等複数の比較サイト記事の記載を突き合わせて確認。Conversational AI（音声エージェント）機能があるためagentFeatureをtrueとした。",
       "popularityTier": 1
     },
@@ -2828,7 +2828,7 @@
       "teamPlanAvailable": true,
       "usageNote": "Free/Plusプランでも無料AI応答が一定数まで利用可。フルのNotion AIはBusinessプラン以上で利用可能。カスタムAIエージェントは別途メータード課金(1,000クレジットあたり$10、繰越不可)。",
       "sourceUrl": "https://www.notion.com/pricing",
-      "checkedAt": "2026-09-23",
+      "checkedAt": "2026-12-21",
       "note": "2025年5月にAIアドオン単体販売が廃止されBusinessプランに統合。月額$20が月払い/年払いいずれの表示か複数情報源で確証が取れなかったため年払い額はnullとした。",
       "popularityTier": 1
     },
