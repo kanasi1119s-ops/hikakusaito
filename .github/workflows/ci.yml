@@ -33,7 +33,7 @@ jobs:
         run: |
           node -e '
             const data = require("./src/data/plans.json");
-            const now = new Date("2026-09-23");
+            const now = new Date();
             const ninetyDaysMs = 90 * 24 * 60 * 60 * 1000;
             let stale = [];
             for (const plan of data.plans) {

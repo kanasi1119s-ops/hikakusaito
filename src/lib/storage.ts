@@ -29,11 +29,38 @@ export interface SavedConditions {
   category?: string;
 }
 
+/**
+ * 保存データやバックアップファイルは壊れている可能性があるため、型が合う項目だけを採用する。
+ * （不正な値がそのまま使われると画面が真っ白になり、再読み込みでも直らなくなる）
+ */
+export function sanitizeConditions(value: unknown): SavedConditions | null {
+  if (typeof value !== "object" || value === null || Array.isArray(value)) return null;
+  const v = value as Record<string, unknown>;
+  const result: SavedConditions = {
+    requiredFeatures: Array.isArray(v.requiredFeatures)
+      ? v.requiredFeatures.filter((f): f is string => typeof f === "string")
+      : [],
+    maxPriceUsd:
+      typeof v.maxPriceUsd === "number" && Number.isFinite(v.maxPriceUsd) && v.maxPriceUsd >= 0
+        ? v.maxPriceUsd
+        : null,
+    billingCycle: v.billingCycle === "annual" ? "annual" : "monthly",
+  };
+  if (typeof v.months === "number" && Number.isFinite(v.months)) result.months = clampMonths(v.months);
+  if (typeof v.keyword === "string") result.keyword = v.keyword;
+  if (typeof v.category === "string") result.category = v.category;
+  return result;
+}
+
+export function clampMonths(months: number): number {
+  return Math.min(60, Math.max(1, Math.round(months) || 1));
+}
+
 export function loadConditions(): SavedConditions | null {
   try {
     const raw = localStorage.getItem(CONDITIONS_KEY);
     if (!raw) return null;
-    return JSON.parse(raw) as SavedConditions;
+    return sanitizeConditions(JSON.parse(raw));
   } catch {
     return null;
   }
@@ -70,7 +97,12 @@ export function restoreBackup(data: unknown): BackupData {
   ) {
     throw new Error("バックアップファイルの形式が正しくありません。");
   }
-  const backup = data as BackupData;
+  const raw = data as BackupData;
+  const backup: BackupData = {
+    ...raw,
+    favorites: raw.favorites.filter((v) => typeof v === "string"),
+    conditions: sanitizeConditions(raw.conditions),
+  };
   saveFavorites(backup.favorites);
   if (backup.conditions) saveConditions(backup.conditions);
   return backup;

@@ -5,6 +5,7 @@ import { estimateTotalCostUsd, usdToJpy, type BillingCycle } from "../lib/calc";
 import { formatUsd, formatJpy } from "../lib/currency";
 import { CATEGORY_LABELS } from "../data/axes";
 import { CompanyBadge } from "./CompanyBadge";
+import { isStale } from "../lib/freshness";
 
 interface PlanTableProps {
   plans: Plan[];
@@ -48,13 +49,14 @@ export function PlanTable({
     copy.sort((a, b) => {
       const av = a[sortKey];
       const bv = b[sortKey];
+      // 未確認（null）は昇順・降順どちらでも末尾に置く
+      if (av === null || bv === null) {
+        if (av !== bv) return av === null ? 1 : -1;
+        return a.service.localeCompare(b.service, "en");
+      }
       let cmp: number;
       if (typeof av === "number" && typeof bv === "number") {
         cmp = av - bv;
-      } else if (av === null) {
-        cmp = bv === null ? 0 : 1;
-      } else if (bv === null) {
-        cmp = -1;
       } else {
         cmp = String(av).localeCompare(String(bv), "en");
       }
@@ -151,7 +153,12 @@ export function PlanTable({
                 </td>
                 <td>{CATEGORY_LABELS[plan.category] ?? plan.category}</td>
                 <td title="編集部による大まかな知名度の目安であり、実際の利用者数調査ではありません">{popularityLabel(plan.popularityTier)}</td>
-                <td>{formatUsd(plan.priceMonthlyUsd)}</td>
+                <td>
+                  {formatUsd(plan.priceMonthlyUsd)}
+                  {plan.priceMonthlyUsd === null && plan.priceAnnualMonthlyUsd !== null && (
+                    <div className="plan-table__checked-at">年払い時 {formatUsd(plan.priceAnnualMonthlyUsd)}/月</div>
+                  )}
+                </td>
                 <td>{formatJpy(monthlyJpy)}</td>
                 <td>{formatUsd(estimate)}</td>
                 <td>{plan.hasFreeTier ? "○" : "×"}</td>
@@ -165,6 +172,7 @@ export function PlanTable({
                     出典
                   </a>
                   <div className="plan-table__checked-at">確認日: {plan.checkedAt}</div>
+                  {isStale(plan.checkedAt) && <div className="stale-badge">要再確認（90日超）</div>}
                   <AffiliateLink planId={plan.id} />
                 </td>
               </tr>

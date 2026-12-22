@@ -1,74 +1,164 @@
 # データ出典一覧（DATA_SOURCES.md）
 
-作成日: 2026-09-23 / 最終更新: 2026-09-27（Microsoft 365 Premiumの再確認、為替レート更新） / 対象: `src/data/plans.json`
+最終更新: 2026-12-22 / 対象: `src/data/plans.json`（149件）
 
-## 出典の調査方法について（重要な制約）
-
-本サイクルの作業環境では、ネットワークの出口制限（egress proxy）により `chatgpt.com` / `openai.com` / `one.google.com` / `gemini.google` / `x.ai` / `www.perplexity.ai` 等、多くの公式ドメインへの直接アクセスができませんでした。直接アクセスできたのは `claude.com` のみです。
-
-そのため、直接アクセスできなかったサービスについては、検索エンジン経由で「公式サイトの内容を要約・引用している複数の二次情報源（2026年9月時点の記事）」を突き合わせて確認する方法を取りました。価格.comのような比較サイトや口コミサイトの独自評価・ランキングは参照していません。**この方法は本来の運用指示書が定める「公式一次情報からの直接確認」を完全には満たしていないため、公開前に必ず各社公式ページでの目視確認をお願いします。**
+## 確認方法
+- 2026-12-22は、各社の公式ページをWebFetch（ページ本文を要約モデル経由で抽出する取得手段）で確認しました。他の比較サイトは根拠にしていません。
+- 53件を確認日2026-12-22に更新しました。料金だけの確認で、機能の○×は以前の内容のままです。
+- 79件は確認日が2026年9月のままです。2026-12-23以降、順に90日を超え、画面に「要再確認（90日超）」と表示されます。
+- 以前のサイクルで二次情報（検索結果）を根拠にした値が残っています。各行の `note` を参照してください。
+- 抜き取り再確認: 12件（claude.com、OpenAI Sora、Mem、Synthesia、Jasper、Frase、Ideogram、Pieces、Elicit、Simplified、Sonix、LALAL.AI）。不一致は0件でした。
+- 掲載終了（公式の案内あり）: OpenAI Sora、Mem、Replika Pro、Refact（クラウド版）、Amazon Q Developer Pro。Amazon Qは告知ページの題名のみ取得できました。
 
 ## プランごとの出典
-
-| # | プラン | 出典URL | 確認日 | 確認方法 |
+| プラン | 月払い | 年払い(月換算) | 出典URL | 確認日 |
 |---|---|---|---|---|
-| 1 | ChatGPT Plus | https://openai.com/chatgpt/pricing/ | 2026-09-23 | 検索エンジン経由（直接アクセス不可） |
-| 2a | ChatGPT Pro（$100ティア） | https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers | 2026-09-26 | 検索エンジン経由（直接アクセス不可）。2026年4月新設の中間ティアを新規追加 |
-| 2b | ChatGPT Pro（$200ティア） | https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers | 2026-09-26 | 検索エンジン経由（直接アクセス不可）。前回サイクルで要確認としていた$100〜$200のばらつきを、2段階ティアとして解消 |
-| 3 | Claude Pro | https://claude.com/pricing | 2026-09-23 | 公式サイト直接取得 |
-| 4 | Claude Max（旧称Max 5x） | https://claude.com/pricing | 2026-09-23 | 公式サイト直接取得 |
-| 5 | Claude Ultra（旧称Max 20x） | https://claude.com/pricing | 2026-09-23 | 公式サイト直接取得＋検索エンジンでダブルチェック |
-| 6 | Google AI Pro (Gemini) | https://one.google.com/about/google-ai-plans/ | 2026-09-23 | 検索エンジン経由（直接アクセス不可） |
-| 7a | Google AI Ultra（$99.99ティア） | https://gemini.google/subscriptions/ | 2026-09-26 | 検索エンジン経由（直接アクセス不可）。2026年のGoogle I/Oで新設された下位ティア |
-| 7b | Google AI Ultra（$199.99ティア） | https://gemini.google/subscriptions/ | 2026-09-26 | 検索エンジン経由（直接アクセス不可）。前回$250→$199.99への改定を「要確認」としていたが、2段階ティア化として確定 |
-| 8 | Perplexity Pro | https://www.perplexity.ai/pricing | 2026-09-23 | 検索エンジン経由（直接アクセス不可） |
-| 9 | Perplexity Max | https://www.perplexity.ai/pricing | 2026-09-23 | 検索エンジン経由（直接アクセス不可）＋ダブルチェック |
-| 10 | SuperGrok | https://x.ai/pricing | 2026-09-23 | 検索エンジン経由（直接アクセス不可）＋ダブルチェック |
-| 11 | SuperGrok Heavy | https://x.ai/pricing | 2026-09-23 | 検索エンジン経由（直接アクセス不可） |
-| 12 | Microsoft 365 Premium (Copilot) | https://www.microsoft.com/en-us/microsoft-365/premium | 2026-09-27 | 検索エンジン経由（直接アクセス不可）。2026-09-27に複数の独立した二次情報源で$19.99/月・単体Copilot Proプラン終了を再確認（数値変更なし） |
-
-## ダブルチェック結果
-
-運用指示書に従い、ランダムに全12件中3件（25%）を、当初とは異なる検索クエリで再照合しました。
-
-| プラン | 再照合した項目 | 結果 |
-|---|---|---|
-| SuperGrok | 月額$30・年額$300 | 一致（誤りなし） |
-| Claude Max 20x | 月額$200 | 一致（誤りなし。一部の自動要約ツールがMax 5xと同額と誤表示する不具合を検出したが、複数の検索結果で$200であることを確認済み） |
-| Perplexity Max | 月額$200・年額$2000 | 一致（誤りなし） |
-
-ダブルチェックで発見した誤り: **0件**。ただし上記の通り、直接アクセスできなかった9プランについては一次情報への直接アクセスができていないため、公開前の最終確認を強く推奨します。
-
-## 未確認（null）のデータ項目
-
-以下は「公式情報で確認できず」として `null` のまま掲載しています（推測での穴埋めはしていません）。
-
-- Google AI Pro / Google AI Ultra の `agentFeature`（自動操作エージェント機能の有無）
-- Perplexity Pro / Perplexity Max の `videoGeneration`（動画生成機能の有無）
-- SuperGrok / SuperGrok Heavy の `agentFeature`
-- Microsoft 365 Premium の `deepResearch`・`videoGeneration`
-- 年払い料金が確認できなかったプラン（ChatGPT Plus/Pro、Google AI Pro/Ultra、Claude Max 5x/20x、Microsoft 365 Premium）の `priceAnnualMonthlyUsd` / `priceAnnualTotalUsd`
-
-## 追加した137プラン（2026-09-23、コーディング支援・画像生成・動画生成・音声音楽生成・文章作成/マーケ・議事録/文字起こし・生産性/オフィス統合・デザイン/プレゼン・リサーチ/学習支援・汎用AIチャット追加分）
-
-12プランのMVP公開後、ユーザーからの依頼により掲載対象を10分野・約140件規模に拡大しました。各分野ごとに個別の調査担当（AIエージェント）が、WebSearch経由で公式サイトの料金ページ情報を複数の第三者情報源と突き合わせて確認する方法で調査しています（この環境では引き続き多くの公式ドメインへ直接アクセスできないため）。
-
-- 個々のプランの出典URL・確認日・確認方法の詳細は、要約表ではなく **`src/data/plans.json` の各レコードの `sourceUrl` / `checkedAt` / `note` フィールドを正としています**（149件を本ドキュメントの表に手動転記すると更新のたびに二重管理になり誤りの元となるため）。
-- 価格が公式に確認できなかった候補（買収・サービス終了・エンタープライズ限定化など）は掲載を見送り、各調査エージェントの報告に理由を残しています。除外理由の詳細はセッションログを参照してください。
-- 中国発サービス（Qwen Chat、Kimi、豆包/Doubao、智譜清言/ChatGLM、訊飛星火/iFlytek Spark）は人民元建て価格を1USD≈7.1CNY（2026年9月時点の目安レート）でUSD換算しています。
-- `note` フィールドに「情報源間で金額表記にばらつきがあった」旨の記載があるプランは、特に公開前の再確認を推奨します。
-
-**公開前の最終確認を特に推奨するプラン（情報源間で数値のばらつきが大きかったもの）**: Play.ht（$19〜$39）、WellSaid Labs、LOVO AI、InVideo AI、Kling AI、Elai.io、Voicemod、Gamma、Tome、Prezi、Pitch、Consensus、Supernormal、v0 by Vercel（個人向け低価格プランが廃止されTeamのみ）、Clipdrop（通貨表記に差異）。
-
-## データ更新履歴
-
-| 日付 | 内容 |
-|---|---|
-| 2026-09-23 | 初版作成（12プラン） |
-| 2026-09-23 | 10分野を追加し149プランに拡大。日本円の参考換算・知名度の目安（★）を追加 |
-| 2026-09-26 | 前回サイクルで「要再確認」としていたChatGPT Pro（$100〜$200のばらつき）とGoogle AI Ultra（価格改定情報）について、WebSearchで複数の独立した二次情報源（ニュース記事・各社公式ヘルプ/購読ページのURL）を突き合わせて再調査。両サービスとも2026年に「同一機能・利用量枠違いの2段階ティア」へ変更されていたことが判明したため、それぞれ1プラン→2プランに分割して掲載（149→151プラン）。公式ドメインへの直接アクセスは環境のネットワーク制限により本サイクルも不可だったため、引き続き公開前の公式ページ目視確認を推奨。残り147プランについては、確認日（2026-09-23）が90日以内であり緊急の更新期限には該当しないため、本サイクルでの全件再調査は見送った（次回以降のサイクルで優先度の高いものから順次実施）。 |
-| 2026-09-27 | 前サイクルの成果（149→151プラン化）がmainに未反映のままブランチに残っていたため本サイクルで統合。加えてMicrosoft 365 Premium（要再確認フラグ）をWebSearchで再確認し数値変更なしを確認、為替レート参考値を更新（158.28→157.19円/USD、確認日2026-09-27）。全151プランの`checkedAt`が90日を超えていないことをスクリプトで確認済み。残る大部分のプランについては、優先度の高いもの（`note`欄で「情報源間でばらつきがあった」と記載のあるプラン）から順次、次サイクル以降で再確認を継続する。 |
-| 2026-10-11 | Claude Pro/Max 5x/Max 20x（$20/$100/$200）を二次情報源で再照合し数値変更なしを確認、確認日を更新。公式サイトは環境のネットワーク制限で直接アクセス不可のため、公開前の目視確認は引き続き必要。 |
-| 2026-12-15 | データ更新サイクル。Claude 3プランを公式サイトで直接再確認（Max 20xは公式表記が「Ultra」・Pro比10倍週間利用量・確認済みアカウントは5時間制限なしに変更、価格$200は不変。Max 5xは「Max」表記）。ChatGPT Proに$500ティアが追加されていると二次情報源が報じているため新規掲載（152プラン、倍率は報道ベースで要目視確認）。ChatGPT Plus/Pro、Google AI Pro/Ultra、GitHub Copilot Pro、Midjourney Standardは二次情報源で価格変更なしを確認。為替を162.06円/USDに更新。Canva Proは情報源間で月額$18と$15のばらつきがあり未更新（要確認）。 |
-
-| 2026-12-18 | 公式ページへ直接アクセスできた claude.com/pricing（Pro $20/$17年払い、Max $100、Ultra $200）と one.google.com（AI Pro $19.99・年払い$199.99、Ultra $99.99月払いのみ）を確認。ChatGPT Go・Google AI Plusを追加（154プラン）。要再確認フラグのあったElai.io・Gamma・InVideo AI・Supernormalを更新、Play.ht・LOVO AI・Tome・Prezi・SuperGrok等は情報源が食い違うため数値を変えず`note`に注記。残る約130プランの確認日は2026-09-23のまま（2026-12-22に90日を超える）。 |
+| ChatGPT Plus | $20 | — | https://openai.com/chatgpt/pricing/ | 2026-12-15 |
+| ChatGPT Pro（$100ティア） | $100 | — | https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers | 2026-12-22 |
+| ChatGPT Pro（$200ティア） | $200 | — | https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers | 2026-12-22 |
+| ChatGPT Pro（$500ティア） | $500 | — | https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers | 2026-12-22 |
+| Claude Pro | $20 | $17 | https://claude.com/pricing | 2026-12-22 |
+| Claude Max | $100 | — | https://claude.com/pricing | 2026-12-22 |
+| Claude Ultra | $200 | — | https://claude.com/pricing | 2026-12-22 |
+| Gemini Google AI Pro | $19.99 | $16.67 | https://one.google.com/about/google-ai-plans/ | 2026-12-18 |
+| Gemini Google AI Ultra（$99.99ティア） | $99.99 | — | https://one.google.com/about/google-ai-plans/ | 2026-12-18 |
+| Gemini Google AI Ultra（$199.99ティア） | $199.99 | — | https://gemini.google/subscriptions/ | 2026-12-15 |
+| Perplexity Pro | $20 | $16.67 | https://www.perplexity.ai/pricing | 2026-09-23 |
+| Perplexity Max | $200 | $166.67 | https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max | 2026-12-22 |
+| Grok SuperGrok | $30 | $25 | https://x.ai/pricing | 2026-09-23 |
+| Grok SuperGrok Heavy | $300 | $250 | https://x.ai/pricing | 2026-09-23 |
+| Microsoft Copilot Microsoft 365 Premium | $19.99 | — | https://www.microsoft.com/en-us/microsoft-365/premium | 2026-09-27 |
+| Mistral Vibe（旧Le Chat） Pro | $14.99 | — | https://mistral.ai/products/le-chat | 2026-12-22 |
+| You.com YouPro | $20 | $15 | https://you.com/pricing | 2026-09-23 |
+| Poe Premium | $19.99 | — | https://poe.com/pricing | 2026-09-23 |
+| Character.AI c.ai+ | $9.99 | $7.92 | https://character.ai/character-ai-plus | 2026-09-23 |
+| Qwen Chat（通義千問） 高級会員（Premium） | $2.68 | $2.35 | https://chat.qwen.ai | 2026-09-23 |
+| Kimi Andante | $6.9 | $5.49 | https://www.kimi.com/en/help/membership/membership-pricing | 2026-09-23 |
+| 豆包（Doubao） 標準版（連続包月） | $9.58 | $8.08 | https://www.doubao.com/ | 2026-09-23 |
+| 智譜清言（ChatGLM） 基礎会員 | $2.68 | — | https://zhujiao.chatglm.cn/ | 2026-09-23 |
+| Coze Premium | $9 | — | https://www.coze.com/open/docs/guides/subscription | 2026-09-23 |
+| Meta AI Meta One Plus | $7.99 | — | https://www.meta.com/help/artificial-intelligence/1864308977565149/ | 2026-09-23 |
+| 訊飛星火（iFlytek Spark） 星火VIP（連続包月） | $2.11 | — | https://xinghuo.xfyun.cn/ | 2026-09-23 |
+| Talkie Talkie+ | $9.99 | — | https://www.talkie-ai.com/ | 2026-09-23 |
+| Chai Pro | — | $13.33 | https://www.chai-ai.com/faq | 2026-12-22 |
+| Cursor Pro | $20 | — | https://www.cursor.com/pricing | 2026-09-23 |
+| GitHub Copilot Pro | $10 | — | https://github.com/features/copilot/plans | 2026-12-15 |
+| Windsurf（旧Codeium） Pro | $20 | — | https://windsurf.com/pricing | 2026-09-23 |
+| Replit Core | — | $18 | https://replit.com/pricing | 2026-12-22 |
+| JetBrains AI Assistant AI Pro（個人向け） | $10 | — | https://www.jetbrains.com/ai-ides/buy/ | 2026-09-23 |
+| Warp（AIターミナル） Build | $20 | $18 | https://www.warp.dev/pricing | 2026-09-23 |
+| v0 by Vercel Team | — | — | https://vercel.com/blog/updated-v0-pricing | 2026-09-23 |
+| Bolt.new Pro | $25 | — | https://bolt.new/pricing | 2026-12-22 |
+| Lovable Pro | $25 | — | https://lovable.dev/pricing | 2026-12-22 |
+| Devin Pro | $20 | — | https://devin.ai/pricing | 2026-12-22 |
+| Blackbox AI Pro | $10 | — | https://www.blackbox.ai/pricing | 2026-09-23 |
+| Pieces for Developers Pro | $18.99 | — | https://pieces.app/pricing | 2026-12-22 |
+| Midjourney Standard | $30 | $24 | https://www.midjourney.com/pricing | 2026-12-15 |
+| Adobe Firefly Standard | $9.99 | — | https://www.adobe.com/products/firefly/plans.html | 2026-12-16 |
+| Ideogram Plus | $20 | $16 | https://ideogram.ai/pricing | 2026-12-22 |
+| Leonardo AI Premium | $30 | $24 | https://leonardo.ai/pricing | 2026-09-23 |
+| Recraft Pro | $20 | $16 | https://www.recraft.ai/docs/plans-and-billing/paid-plans | 2026-12-22 |
+| Freepik AI Suite Premium | $20 | $14.5 | https://www.freepik.com/ai/docs/pricing | 2026-09-23 |
+| NightCafe Creator AI Hobbyist | $9.99 | $7.99 | https://creator.nightcafe.studio/pricing | 2026-09-23 |
+| Playground AI Pro | $15 | $12 | https://playgroundai.com/design/pricing | 2026-09-23 |
+| Canva Pro | $18 | $15 | https://www.canva.com/pricing/ | 2026-12-16 |
+| Fotor Pro | $12.99 | $8.99 | https://www.fotor.com/pricing/ | 2026-09-23 |
+| Clipdrop Pro | $9 | — | https://clipdrop.co/pricing | 2026-09-23 |
+| Artbreeder Starter | $8.99 | $7.49 | https://www.artbreeder.com/pricing | 2026-09-23 |
+| PhotoRoom Pro | $12.99 | $7.5 | https://www.photoroom.com/blog/photoroom-vs-picsart | 2026-12-22 |
+| Krea AI Basic | $9 | $5 | https://www.krea.ai/pricing | 2026-09-23 |
+| Runway Standard | $15 | $12 | https://runwayml.com/pricing | 2026-09-23 |
+| Pika Starter | $10 | $8 | https://pika.art/pricing | 2026-12-22 |
+| Luma AI (Dream Machine) Plus | $30 | $25 | https://lumalabs.ai/pricing | 2026-12-22 |
+| HeyGen Creator | $29 | $24 | https://www.heygen.com/pricing | 2026-12-22 |
+| Synthesia Starter | $19 | $14 | https://www.synthesia.io/pricing | 2026-12-22 |
+| Kling AI Standard | $10 | $6.6 | https://kling.ai/app/membership/membership-plan | 2026-09-23 |
+| Descript Creator | $35 | $24 | https://www.descript.com/pricing | 2026-12-22 |
+| InVideo AI Plus | $60 | $30 | https://invideo.io/pricing/ | 2026-12-18 |
+| Elai.io Creator | $29 | $23 | https://elai.io/pricing | 2026-12-18 |
+| D-ID Lite | $5.9 | $4.7 | https://www.d-id.com/pricing/ | 2026-09-23 |
+| Colossyan Starter | — | — | https://www.colossyan.com/pricing/ | 2026-09-23 |
+| Vidu Standard | $10 | $8 | https://www.vidu.com/pricing | 2026-09-23 |
+| CapCut Pro Pro | $19.99 | $15 | https://www.capcut.com/pricing | 2026-12-22 |
+| ElevenLabs Creator | $22 | $18.33 | https://elevenlabs.io/pricing | 2026-12-16 |
+| Suno Pro | $10 | $8 | https://suno.com/pricing | 2026-12-22 |
+| Udio Standard | $10 | $8 | https://www.udio.com/pricing | 2026-09-23 |
+| Murf AI Creator | $29 | $19 | https://murf.ai/pricing | 2026-09-23 |
+| Speechify Premium | $29 | $11.58 | https://speechify.com/pricing | 2026-12-22 |
+| Play.ht Creator | $39 | — | https://play.ht/pricing | 2026-09-23 |
+| WellSaid Labs Maker | $49 | $44 | https://wellsaidlabs.com/pricing | 2026-09-23 |
+| LOVO AI Basic | $24 | — | https://lovo.ai/pricing | 2026-09-23 |
+| Podcastle Storyteller | $14.99 | $11.99 | https://podcastle.ai/pricing | 2026-09-23 |
+| Adobe Podcast Premium | $9.99 | $8.33 | https://podcast.adobe.com/en/plans | 2026-09-23 |
+| Voicemod Pro | $14.99 | $8.33 | https://www.voicemod.net/pricing/ | 2026-09-23 |
+| LALAL.AI Pro | — | $15 | https://www.lalal.ai/pricing/ | 2026-12-22 |
+| Boomy Creator | $9.99 | — | https://boomy.com/pricing | 2026-09-23 |
+| Jasper Pro | $69 | $59 | https://www.jasper.ai/pricing | 2026-12-22 |
+| Copy.ai Chat | $29 | $24 | https://www.copy.ai/pricing | 2026-12-22 |
+| Writesonic Standard | — | — | https://writesonic.com/pricing | 2026-09-23 |
+| Rytr Unlimited (Saver) | — | — | https://rytr.me/pricing | 2026-09-23 |
+| Sudowrite Professional | $29 | $22 | https://docs.sudowrite.com/plans--account/wBnmhtSyMcWtk2BLzifGkz/what-plans-are-available/9gCe9ug7WX7SasXWeh3rcV | 2026-12-22 |
+| Grammarly Pro(旧Premium) | $30 | $12 | https://www.grammarly.com/plans | 2026-12-16 |
+| QuillBot Premium | $19.95 | $8.33 | https://quillbot.com/upgrade | 2026-09-23 |
+| Surfer SEO Standard | $99 | — | https://surferseo.com/pricing/ | 2026-09-23 |
+| Frase Starter | $69 | $55 | https://www.frase.io/pricing/ | 2026-12-22 |
+| Anyword Starter | $49 | $39 | https://www.anyword.com/pricing | 2026-12-22 |
+| Wordtune Unlimited | $19.99 | $9.99 | https://www.wordtune.com/plans | 2026-09-23 |
+| ContentShake AI 標準プラン(アドオン) | $60 | — | https://www.semrush.com/contentshake/pricing/ | 2026-09-23 |
+| Simplified Pro | $29 | $19 | https://simplified.com/pricing | 2026-12-22 |
+| Copysmith Starter | $19 | — | https://www.copysmith.ai/pricing | 2026-09-23 |
+| INK Editor Professional | $49 | — | https://inkforall.com/pricing/ | 2026-09-23 |
+| Otter.ai Pro | $16.99 | $8.33 | https://otter.ai/pricing | 2026-09-23 |
+| Notta Pro | — | $8.17 | https://www.notta.ai/en/pricing | 2026-12-22 |
+| Fireflies.ai Pro | $18 | $10 | https://fireflies.ai/blog/fireflies-pricing-which-plan-is-right-for-you | 2026-12-22 |
+| Fathom Premium | — | — | https://www.fathom.ai/pricing | 2026-09-23 |
+| Grain Starter | $19 | $15 | https://grain.com/pricing | 2026-09-23 |
+| tl;dv Pro | $29 | $18 | https://tldv.io/pricing | 2026-09-23 |
+| Rev Essentials | $29.99 | $25.49 | https://www.rev.com/pricing | 2026-12-22 |
+| Sonix Core | $25 | $20.83 | https://sonix.ai/pricing | 2026-12-22 |
+| Trint Starter | $80 | — | https://trint.com/pricing | 2026-09-23 |
+| Verbit Self-Service | $29 | — | https://verbit.ai/pricing-package/ | 2026-09-23 |
+| Krisp Pro | — | — | https://krisp.ai/pricing/ | 2026-09-23 |
+| Avoma Startup | $29 | $19 | https://www.avoma.com/pricing | 2026-12-22 |
+| MeetGeek Pro | $15.99 | $9.99 | https://meetgeek.ai/pricing | 2026-12-22 |
+| Supernormal Team | $20 | — | https://www.supernormal.com/pricing | 2026-12-18 |
+| Notion AI Business（Notion AI込み） | $24 | $20 | https://www.notion.com/pricing | 2026-12-16 |
+| Zoom AI Companion AI Companion Standalone | $10 | — | https://www.zoom.com/en/pricing/ | 2026-09-23 |
+| Slack AI Business+ | $18 | $15 | https://slack.com/pricing | 2026-12-22 |
+| ClickUp AI (ClickUp Brain) Business（Brain込み） | — | $17 | https://clickup.com/pricing | 2026-12-22 |
+| Coda AI Team | $36 | $30 | https://coda.io/pricing | 2026-09-23 |
+| Asana Intelligence Advanced（Asana Intelligence搭載） | $30.49 | $24.99 | https://asana.com/pricing | 2026-12-22 |
+| Reclaim AI Business | $18 | $15 | https://reclaim.ai/pricing | 2026-12-22 |
+| Motion Pro AI | $29 | $19 | https://www.usemotion.com/pricing | 2026-09-23 |
+| Todoist AI Assist Pro | $7 | $5 | https://www.todoist.com/pricing | 2026-12-22 |
+| Airtable AI Team | $24 | $20 | https://airtable.com/pricing | 2026-09-23 |
+| monday AI Pro | $24 | $19 | https://monday.com/pricing | 2026-09-23 |
+| Miro AI Starter | $10 | $8 | https://miro.com/process-mapping/ | 2026-12-22 |
+| Gamma Pro | $25 | $18 | https://gamma.app/pricing | 2026-12-18 |
+| Tome Pro | $16 | — | https://tome.app/pricing | 2026-09-23 |
+| Beautiful.ai Pro | — | $14.5 | https://www.beautiful.ai/pricing | 2026-12-22 |
+| Framer Pro | $45 | $30 | https://www.framer.com/pricing/ | 2026-09-23 |
+| Pitch Plus | $15 | $12 | https://pitch.com/pricing | 2026-09-23 |
+| Prezi Premium | $25 | — | https://prezi.com/pricing/ | 2026-09-23 |
+| Designs.ai Basic | $29 | — | https://designs.ai/en/pricing | 2026-09-23 |
+| Looka Brand Kit（年払いのみ） | — | $8 | https://looka.com/pricing/ | 2026-09-23 |
+| Uizard Pro | $19 | $12 | https://uizard.io/pricing/ | 2026-09-23 |
+| Visme Business | — | $24.75 | https://www.visme.co/pricing/ | 2026-12-22 |
+| SlidesAI Pro | $12 | $10 | https://www.slidesai.io/ai-info | 2026-12-22 |
+| Plus AI Basic | $15 | $10 | https://plusai.com/pricing/ | 2026-12-22 |
+| Elicit Pro | — | $49 | https://elicit.com/pricing | 2026-12-22 |
+| Consensus Pro | $20 | $12 | https://consensus.app/pricing/ | 2026-09-23 |
+| Genspark Plus | $24.99 | $19.99 | https://www.genspark.ai/helpcenter/membership-plans | 2026-12-22 |
+| SciSpace Premium | $20 | $12 | https://scispace.com/typeset-pricing/ | 2026-09-23 |
+| Scholarcy Personal(有料個人プラン) | $9.99 | $7.5 | https://www.scholarcy.com/pricing | 2026-09-23 |
+| Khanmigo Learner/Parent | $4 | $3.67 | https://www.khanmigo.ai/pricing | 2026-12-22 |
+| Quizlet Quizlet Plus | $7.99 | $2.99 | https://quizlet.com/upgrade | 2026-09-23 |
+| Course Hero Premier | $39.95 | $9.95 | https://www.coursehero.com/membership/ | 2026-09-23 |
+| Chegg Study Pack | $19.95 | $9.95 | https://www.chegg.com/study/pack | 2026-09-23 |
+| Wolfram|Alpha Pro Pro | $9.99 | $5 | https://www.wolframalpha.com/pro/pricing | 2026-12-22 |
+| Photomath Photomath Plus | $9.99 | $5.83 | https://support.google.com/photomath/answer/14330572 | 2026-09-23 |
+| StudyFetch Premium | $11.99 | $7.99 | https://studyfetch.com/pricing | 2026-09-23 |
+| Coursera Plus(Coach機能) Coursera Plus(月払い) | $59 | $33.25 | https://www.coursera.org/courseraplus | 2026-12-22 |
+| Brainly Brainly Plus | $10 | $3.25 | https://brainly.com/plus/ | 2026-09-23 |
+| ChatGPT Go | $8 | — | https://openai.com/index/introducing-chatgpt-go | 2026-12-18 |
+| Gemini Google AI Plus | $7.99 | — | https://one.google.com/about/google-ai-plans/ | 2026-12-18 |

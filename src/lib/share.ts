@@ -1,10 +1,14 @@
 const SELECTED_PARAM = "selected";
 
-export function readSelectedFromUrl(): string[] {
+export const MAX_SELECTED = 4;
+
+/** URLの指定から、実在するIDだけを重複なしで最大4件取り出す。 */
+export function readSelectedFromUrl(validIds?: ReadonlySet<string>): string[] {
   const params = new URLSearchParams(window.location.search);
   const raw = params.get(SELECTED_PARAM);
   if (!raw) return [];
-  return raw.split(",").map((s) => s.trim()).filter(Boolean);
+  const ids = raw.split(",").map((s) => s.trim()).filter((s) => s && (!validIds || validIds.has(s)));
+  return [...new Set(ids)].slice(0, MAX_SELECTED);
 }
 
 export function buildShareUrl(selectedIds: string[]): string {

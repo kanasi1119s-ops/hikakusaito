@@ -103,6 +103,7 @@ function sleep(ms) {
 }
 
 const confirmedChanges = [];
+let failedCount = 0;
 
 for (const plan of batch) {
   console.log(`確認中: ${plan.service} ${plan.planName} (${plan.id})`);
@@ -113,6 +114,8 @@ for (const plan of batch) {
     console.warn(`  [警告] ${plan.id}: 呼び出し失敗 - ${err instanceof Error ? err.message : String(err)}`);
   }
 
+  if (!result) failedCount += 1;
+
   if (result && result.changed === true && result.confidence === "high") {
     confirmedChanges.push({ plan, result });
     console.log(`  → 変化を検知: ${result.summaryJa}`);
@@ -121,6 +124,12 @@ for (const plan of batch) {
   }
 
   await sleep(1000);
+}
+
+// 全件が失敗した場合は「変化なし」ではなく失敗として終了する（黙って止まったままになるのを防ぐ）
+if (batch.length > 0 && failedCount === batch.length) {
+  console.error("::error::すべての確認が失敗しました（APIの利用上限やキー設定を確認してください）。");
+  process.exit(1);
 }
 
 if (confirmedChanges.length === 0) {

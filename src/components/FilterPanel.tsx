@@ -1,4 +1,5 @@
 import type { FilterState } from "../lib/filters";
+import { clampMonths } from "../lib/storage";
 import { CATEGORY_LABELS, CATEGORY_ORDER } from "../data/axes";
 
 interface FilterPanelProps {
@@ -80,7 +81,7 @@ export function FilterPanel({ filters, onChange }: FilterPanelProps) {
           onChange={(e) =>
             onChange({
               ...filters,
-              maxPriceUsd: e.target.value === "" ? null : Number(e.target.value),
+              maxPriceUsd: e.target.value === "" ? null : Math.max(0, Number(e.target.value)),
             })
           }
           placeholder="指定しない場合は空欄"
@@ -108,7 +109,7 @@ export function FilterPanel({ filters, onChange }: FilterPanelProps) {
             min={1}
             max={60}
             value={filters.months}
-            onChange={(e) => onChange({ ...filters, months: Number(e.target.value) || 1 })}
+            onChange={(e) => onChange({ ...filters, months: clampMonths(Number(e.target.value)) })}
           />
         </label>
       </div>

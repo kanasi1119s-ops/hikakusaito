@@ -24,7 +24,8 @@ export function applyFilters<T extends Record<string, unknown>>(
 ): T[] {
   return plans.filter((plan) => {
     if (filters.keyword.trim()) {
-      const kw = filters.keyword.trim().toLowerCase();
+      // 全角英数字でも一致するように正規化する
+      const kw = filters.keyword.trim().normalize("NFKC").toLowerCase();
       const company = String(plan.company ?? "").toLowerCase();
       const service = String(plan.service ?? "").toLowerCase();
       const planName = String(plan.planName ?? "").toLowerCase();

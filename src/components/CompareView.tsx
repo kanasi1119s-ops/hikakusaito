@@ -4,6 +4,7 @@ import { AXES } from "../data/axes";
 import { usdToJpy } from "../lib/calc";
 import { formatJpy } from "../lib/currency";
 import { CompanyBadge } from "./CompanyBadge";
+import { isStale } from "../lib/freshness";
 
 interface CompareViewProps {
   plans: Plan[];
@@ -87,6 +88,7 @@ export function CompareView({ plans, onRemove, jpyPerUsd }: CompareViewProps) {
                   出典
                 </a>
                 <div>{plan.checkedAt}</div>
+                {isStale(plan.checkedAt) && <div className="stale-badge">要再確認（90日超）</div>}
               </td>
             ))}
           </tr>

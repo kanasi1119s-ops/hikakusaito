@@ -1,4 +1,4 @@
-const CACHE_NAME = "hikakusaito-cache-v1";
+const CACHE_NAME = "hikakusaito-cache-v2";
 
 self.addEventListener("install", () => {
   self.skipWaiting();
@@ -18,6 +18,21 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET") return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+
+  // ページ本体は通信できる限り最新版を取得し、オフラインのときだけ保存分を使う
+  if (request.mode === "navigate") {
+    event.respondWith(
+      caches.open(CACHE_NAME).then((cache) =>
+        fetch(request)
+          .then((response) => {
+            if (response.ok) cache.put(request, response.clone());
+            return response;
+          })
+          .catch(() => cache.match(request)),
+      ),
+    );
+    return;
+  }
 
   event.respondWith(
     caches.open(CACHE_NAME).then(async (cache) => {

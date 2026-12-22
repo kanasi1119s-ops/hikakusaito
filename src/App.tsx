@@ -11,13 +11,16 @@ import { AboutPage } from "./components/AboutPage";
 import { HowToPage } from "./components/HowToPage";
 import { NewsPage } from "./components/NewsPage";
 import { PLANS, EXCHANGE_RATE } from "./data/loadPlans";
+import { isStale } from "./lib/freshness";
 import { loadFavorites, saveFavorites, loadConditions, saveConditions } from "./lib/storage";
 import { readSelectedFromUrl, writeSelectedToUrl, buildShareUrl } from "./lib/share";
 
 function App() {
   const [view, setView] = useState<View>("list");
   const [favorites, setFavorites] = useState<string[]>(() => loadFavorites());
-  const [selectedIds, setSelectedIds] = useState<string[]>(() => readSelectedFromUrl());
+  const [selectedIds, setSelectedIds] = useState<string[]>(() =>
+    readSelectedFromUrl(new Set(PLANS.map((p) => p.id))),
+  );
   const [filters, setFilters] = useState<FilterState>(() => {
     const saved = loadConditions();
     return saved ? { ...DEFAULT_FILTERS, ...saved } : DEFAULT_FILTERS;
@@ -70,6 +73,8 @@ function App() {
     if (saved) setFilters({ ...DEFAULT_FILTERS, ...saved });
   }
 
+  const staleCount = PLANS.filter((p) => isStale(p.checkedAt)).length;
+
   return (
     <div className="app">
       <Header view={view} onChangeView={setView} compareCount={selectedIds.length} />
@@ -86,6 +91,11 @@ function App() {
             <p className="exchange-rate-note">
               為替レート: {EXCHANGE_RATE.asOf}時点 1USD=¥{EXCHANGE_RATE.jpyPerUsd.toFixed(2)}（毎日変動します。実際のご請求額はカード会社のレートによります）
             </p>
+            {staleCount > 0 && (
+              <p className="stale-notice">
+                {PLANS.length}件中{staleCount}件は、確認日から90日を超えています。表の「要再確認」の付いた料金は、出典の公式サイトで必ずご確認ください。
+              </p>
+            )}
             <PlanTable
               plans={filteredPlans}
               favorites={favorites}
