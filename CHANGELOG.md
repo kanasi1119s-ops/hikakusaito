@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased] - 2026-12-23
+
+### Changed
+- 確認日が90日を超えていた料金のうち17件を公式ページで照合し更新（Windsurf→Devin、Grain Starter→Pro、Krisp Pro→Core、ColossyanをProfessionalに差し替え等）
+- 月払い料金を公式ページで確認できなかったものは未確認表示に変更（Framer、Artbreeder、monday、Colossyan）
+- 説明書の基準日と画面画像を更新
+
+### Removed
+- 公式の現行プランにないWritesonic Standard、Rytr Unlimited、v0 Teamの掲載を終了（149→146件）
+
 ## [Unreleased] - 2026-12-22
 
 ### Changed
