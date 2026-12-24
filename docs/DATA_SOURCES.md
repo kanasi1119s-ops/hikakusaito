@@ -1,8 +1,10 @@
 # データ出典一覧（DATA_SOURCES.md）
 
-最終更新: 2026-12-23 / 対象: `src/data/plans.json`（146件）
+最終更新: 2026-12-24 / 対象: `src/data/plans.json`（146件）
 
 ## 確認方法
+- 2026-12-24: 90日を超えていた58件を再度対象にし、5件を更新しました（Kimiは旧AndanteをGoに置き換え）。残る53件は確認できていません。多くは通信先の制限（cursor.com、zoom.us、play.htなど）、ボット対策（HTTP 403）、ドル建て料金が表示されないことが理由です。
+- 2026-12-24の照合: 更新した5件のうち4件（Kimi、Fathom、tl;dv、Warp）の料金を、取得した公式ページの本文と2回目の突き合わせで確認しました。不一致は0件でした。
 - 2026-12-23: 確認日が90日を超えていた78件を対象に、公式ページをブラウザ（Playwright）で開いて照合しました。17件を更新し、3件は掲載を終了しました。残る58件は確認できていません（接続制限・表示不可・ドル建て料金の記載なしなど）。
 - 掲載終了の根拠: Writesonic Standard と Rytr Unlimited は公式料金ページのプラン構成から消えています。v0 の Team は公式ブログ（vercel.com/blog/updated-v0-pricing）で新規向けプラン一覧にありません。
 - 2026-12-22は、各社の公式ページをWebFetch（ページ本文を要約モデル経由で抽出する取得手段）で確認しました。他の比較サイトは根拠にしていません。
@@ -35,7 +37,7 @@
 | Poe Premium | $19.99 | — | https://poe.com/pricing | 2026-09-23 |
 | Character.AI c.ai+ | $9.99 | $7.92 | https://character.ai/character-ai-plus | 2026-09-23 |
 | Qwen Chat（通義千問） 高級会員（Premium） | $2.68 | $2.35 | https://chat.qwen.ai | 2026-09-23 |
-| Kimi Andante | $6.9 | $5.49 | https://www.kimi.com/en/help/membership/membership-pricing | 2026-09-23 |
+| Kimi Go | $6.9 | $5.49 | https://www.kimi.com/en/help/membership/membership-pricing | 2026-12-24 |
 | 豆包（Doubao） 標準版（連続包月） | $9.58 | $8.08 | https://www.doubao.com/ | 2026-09-23 |
 | 智譜清言（ChatGLM） 基礎会員 | $2.68 | — | https://zhujiao.chatglm.cn/ | 2026-09-23 |
 | Coze Premium | $9 | — | https://www.coze.com/open/docs/guides/subscription | 2026-09-23 |
@@ -48,7 +50,7 @@
 | Devin（旧Windsurf） Pro | $20 | — | https://windsurf.com/pricing | 2026-12-23 |
 | Replit Core | — | $18 | https://replit.com/pricing | 2026-12-22 |
 | JetBrains AI Assistant AI Pro（個人向け） | $10 | $8.33 | https://www.jetbrains.com/ai-ides/buy/ | 2026-12-23 |
-| Warp（AIターミナル） Build | $20 | $18 | https://www.warp.dev/pricing | 2026-09-23 |
+| Warp（AIターミナル） Build | $20 | $18 | https://www.warp.dev/pricing | 2026-12-24 |
 | Bolt.new Pro | $25 | — | https://bolt.new/pricing | 2026-12-22 |
 | Lovable Pro | $25 | — | https://lovable.dev/pricing | 2026-12-22 |
 | Devin Pro | $20 | — | https://devin.ai/pricing | 2026-12-22 |
@@ -110,9 +112,9 @@
 | Otter.ai Pro | $16.99 | $8.33 | https://otter.ai/pricing | 2026-12-23 |
 | Notta Pro | — | $8.17 | https://www.notta.ai/en/pricing | 2026-12-22 |
 | Fireflies.ai Pro | $18 | $10 | https://fireflies.ai/blog/fireflies-pricing-which-plan-is-right-for-you | 2026-12-22 |
-| Fathom Premium | — | — | https://www.fathom.ai/pricing | 2026-09-23 |
+| Fathom Premium | $20 | $16 | https://www.fathom.ai/pricing | 2026-12-24 |
 | Grain Pro | $19 | $15 | https://grain.com/pricing | 2026-12-23 |
-| tl;dv Pro | $29 | $18 | https://tldv.io/pricing | 2026-09-23 |
+| tl;dv Pro | $29 | $18 | https://tldv.io/app/pricing/ | 2026-12-24 |
 | Rev Essentials | $29.99 | $25.49 | https://www.rev.com/pricing | 2026-12-22 |
 | Sonix Core | $25 | $20.83 | https://sonix.ai/pricing | 2026-12-22 |
 | Trint Starter | $80 | — | https://trint.com/pricing | 2026-09-23 |
@@ -130,7 +132,7 @@
 | Reclaim AI Business | $18 | $15 | https://reclaim.ai/pricing | 2026-12-22 |
 | Motion Pro AI | $29 | $19 | https://www.usemotion.com/pricing | 2026-12-23 |
 | Todoist AI Assist Pro | $7 | $5 | https://www.todoist.com/pricing | 2026-12-22 |
-| Airtable AI Team | $24 | $20 | https://airtable.com/pricing | 2026-09-23 |
+| Airtable AI Team | — | $20 | https://airtable.com/pricing | 2026-12-24 |
 | monday AI Pro | — | $19 | https://monday.com/pricing | 2026-12-23 |
 | Miro AI Starter | $10 | $8 | https://miro.com/process-mapping/ | 2026-12-22 |
 | Gamma Pro | $25 | $18 | https://gamma.app/pricing | 2026-12-18 |

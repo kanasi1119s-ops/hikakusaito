@@ -1,5 +1,5 @@
 {
-  "dataUpdatedAt": "2026-12-23",
+  "dataUpdatedAt": "2026-12-24",
   "exchangeRate": {
     "jpyPerUsd": 162.06,
     "asOf": "2026-12-15",
@@ -508,10 +508,10 @@
       "popularityTier": 3
     },
     {
-      "id": "kimi-andante",
+      "id": "kimi-go",
       "company": "Moonshot AI",
       "service": "Kimi",
-      "planName": "Andante",
+      "planName": "Go",
       "category": "general_chat",
       "descriptionJa": "中国のMoonshot AIが提供する汎用AIチャットアシスタント。長文処理や資料作成、リサーチ用途に強みを持つ。",
       "mainModel": "Moonshot AI Kimiシリーズの最新モデル（自動更新）",
@@ -526,10 +526,10 @@
       "agentFeature": true,
       "apiIncluded": false,
       "teamPlanAvailable": false,
-      "usageNote": "2026年8月時点の4段階会員（Andante 49元・Moderato 99元・Allegretto 199元・Allegro 699元/月）のうち最安位。2026年7月に需要急増で一時新規販売停止となった報道もあり、供給状況は変動する可能性がある。コーディング用のKimi Codeは別プランとして分離されている。",
+      "usageNote": "文書作成・プレゼン・Deep Research・Webサイト公開向け。Kimi Codeは含まれない。クレジットは毎月更新で繰り越しなし。中国向けの現行プランはGo・Plus・Pro・Max・Ultra。",
       "sourceUrl": "https://www.kimi.com/en/help/membership/membership-pricing",
-      "checkedAt": "2026-09-23",
-      "note": "現地価格（人民元）をUSD換算（1USD≈7.1CNY、2026年9月時点の目安レート）。kucoin.com、geotoolbox.ai等の複数の第三者情報源を検索エンジン経由で突き合わせて確認。",
+      "checkedAt": "2026-12-24",
+      "note": "2026-12-24: 公式ヘルプで月払い49元・年払い468元（2026年10月19日時点の表記）を確認。旧Andanteは既存契約者向けのため掲載をGoに置き換え。米ドルは1USD≈7.1CNYの目安換算。",
       "popularityTier": 3
     },
     {
@@ -851,10 +851,10 @@
       "agentFeature": true,
       "apiIncluded": false,
       "teamPlanAvailable": true,
-      "usageNote": "月1,500のAIクレジットを含む。2026年5月からBYOK（自分のAPIキー使用）にも対応し追加のモデル利用料は実費。上位にMax($200/月、18,000クレジット)あり。",
+      "usageNote": "月$20分のエージェント利用を含む。超過分は追加購入。上位にMax（月$200）あり。",
       "sourceUrl": "https://www.warp.dev/pricing",
-      "checkedAt": "2026-09-23",
-      "note": "複数の二次情報源を突き合わせて確認。",
+      "checkedAt": "2026-12-24",
+      "note": "2026-12-24: 公式料金ページで月$20と月$18（支払い周期の切り替え表示）を確認。ページの構成が変わりやすいため、申し込み前に公式で確認してください。",
       "popularityTier": 3
     },
     {
@@ -2390,9 +2390,9 @@
       "category": "meeting_transcription",
       "descriptionJa": "Zoom・Google Meet・Teamsの会議を録画・文字起こしし、AIによる要約とハイライト作成、CRMへのメモ転記を行う会議記録ツール。",
       "mainModel": "独自音声認識モデル + 生成AIによる要約(Ask Fathom)",
-      "priceMonthlyUsd": null,
-      "priceAnnualMonthlyUsd": null,
-      "priceAnnualTotalUsd": null,
+      "priceMonthlyUsd": 20,
+      "priceAnnualMonthlyUsd": 16,
+      "priceAnnualTotalUsd": 192,
       "hasFreeTier": true,
       "webSearch": false,
       "deepResearch": false,
@@ -2403,8 +2403,8 @@
       "teamPlanAvailable": true,
       "usageNote": "公式情報で確認できず: 利用枠の詳細は公式サイトをご確認ください。",
       "sourceUrl": "https://www.fathom.ai/pricing",
-      "checkedAt": "2026-09-23",
-      "note": "2026-12-22: 公式ページの表示が以前の記録と一致せず、後継プランを特定できないため料金を未確認扱いにしました。",
+      "checkedAt": "2026-12-24",
+      "note": "2026-12-24: 公式料金ページで個人向けPremiumの月払い$20・年払い月あたり$16を確認（年額は16×12の計算値）。",
       "popularityTier": 2
     },
     {
@@ -2452,9 +2452,9 @@
       "apiIncluded": false,
       "teamPlanAvailable": true,
       "usageNote": "無料プランでも録画・文字起こしは無制限。Proはカスタムプロンプト、CRM連携(HubSpot/Salesforce/Pipedrive)を追加。年払い40%オフのプロモーションが継続中との情報あり。",
-      "sourceUrl": "https://tldv.io/pricing",
-      "checkedAt": "2026-09-23",
-      "note": "公式情報を転載した比較記事(Claap, get-alfred.ai, Capterra)を突き合わせて確認。",
+      "sourceUrl": "https://tldv.io/app/pricing/",
+      "checkedAt": "2026-12-24",
+      "note": "2026-12-24: 公式料金ページで月払い$29・年払い月あたり$18（1席）を確認（年額は18×12の計算値）。",
       "popularityTier": 3
     },
     {
@@ -2890,7 +2890,7 @@
       "category": "productivity_office",
       "descriptionJa": "データベースとスプレッドシートを組み合わせたノーコード業務プラットフォームで、AI機能により自動要約・感情分析・コンテンツ生成などを行う。",
       "mainModel": null,
-      "priceMonthlyUsd": 24,
+      "priceMonthlyUsd": null,
       "priceAnnualMonthlyUsd": 20,
       "priceAnnualTotalUsd": 240,
       "hasFreeTier": false,
@@ -2903,8 +2903,8 @@
       "teamPlanAvailable": true,
       "usageNote": "無料プランにはAIクレジットは含まれない。各有料プランに月間AIクレジットが付与され、超過分は追加購入可能。",
       "sourceUrl": "https://airtable.com/pricing",
-      "checkedAt": "2026-09-23",
-      "note": "複数の比較サイトの記載を突き合わせて確認。",
+      "checkedAt": "2026-12-24",
+      "note": "2026-12-24: 公式料金ページで年払い月あたり$20（1ユーザー）を確認。月払い料金はページで確認できず未確認にしました。",
       "popularityTier": 2
     },
     {

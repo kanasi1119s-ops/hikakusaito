@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased] - 2026-12-24
+
+### Changed
+- 公式ページで確認できた4件（Fathom Premium、tl;dv Pro、Warp Build、Airtable AI Team）を更新
+- Kimiの掲載を旧Andante（既存契約者向け）から現行のGoプランに置き換え
+
 ## [Unreleased] - 2026-12-23
 
 ### Changed

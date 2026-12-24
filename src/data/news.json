@@ -1,6 +1,13 @@
 {
-  "lastCheckedAt": "2026-12-22",
+  "lastCheckedAt": "2026-12-24",
   "articles": [
+    {
+      "id": "2026-12-24-recheck",
+      "date": "2026-12-24",
+      "title": "Kimi・Fathomなど5件の掲載内容を更新しました",
+      "body": "公式ページをもとに、Kimiの掲載を旧AndanteからGoプランに置き換え、FathomのPremium料金（月払い$20・年払い月あたり$16）を掲載しました。tl;dv ProとWarp Buildは確認日を更新し、Airtableは確認できない月払い料金を未確認にしました。公式ページで確認できなかったプランは、以前の確認日のまま掲載しています。",
+      "relatedServices": []
+    },
     {
       "id": "2026-12-22-recheck",
       "date": "2026-12-22",
