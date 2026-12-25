@@ -26,26 +26,8 @@ jobs:
       - name: Check data freshness
         id: check
         run: |
-          node -e '
-            const data = require("./src/data/plans.json");
-            const now = new Date();
-            const ninetyDaysMs = 90 * 24 * 60 * 60 * 1000;
-            const stale = [];
-            for (const plan of data.plans) {
-              const checked = new Date(plan.checkedAt);
-              if (now.getTime() - checked.getTime() > ninetyDaysMs) {
-                stale.push(`- ${plan.service} ${plan.planName} (id: ${plan.id}, checkedAt: ${plan.checkedAt})`);
-              }
-            }
-            const fs = require("fs");
-            if (stale.length > 0) {
-              fs.writeFileSync("stale.txt", stale.join("\n"));
-              console.log("STALE_FOUND=true");
-            } else {
-              console.log("STALE_FOUND=false");
-            }
-          ' | tee check-output.log
-          if grep -q "STALE_FOUND=true" check-output.log; then
+          node scripts/check-freshness.mjs > stale.txt
+          if [ -s stale.txt ]; then
             echo "stale=true" >> "$GITHUB_OUTPUT"
           else
             echo "stale=false" >> "$GITHUB_OUTPUT"
@@ -55,6 +37,7 @@ jobs:
         if: steps.check.outputs.stale == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
           GH_REPO: ${{ github.repository }}
         run: |
           TITLE="[自動チェック] 確認日が90日を超えたプランがあります"
@@ -69,6 +52,9 @@ jobs:
 
           # ラベルが未作成だと issue create が失敗し通知が届かないため、先に用意する
           gh label create data-freshness --color FBCA04 --force
+          # ラベルが未作成だと issue の作成が失敗するため、先に用意する
+          gh label create data-freshness --color FBCA04 --description "データの再確認が必要" --force
+
           EXISTING=$(gh issue list --search "$TITLE in:title" --state open --json number --jq '.[0].number' || true)
           if [ -n "$EXISTING" ]; then
             gh issue comment "$EXISTING" --body-file "$BODY_FILE"

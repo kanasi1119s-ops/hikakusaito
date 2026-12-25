@@ -31,23 +31,13 @@ jobs:
 
       - name: Check data freshness (warn only, does not fail the build)
         run: |
-          node -e '
-            const data = require("./src/data/plans.json");
-            const now = new Date();
-            const ninetyDaysMs = 90 * 24 * 60 * 60 * 1000;
-            let stale = [];
-            for (const plan of data.plans) {
-              const checked = new Date(plan.checkedAt);
-              if (now.getTime() - checked.getTime() > ninetyDaysMs) {
-                stale.push(`${plan.id} (checkedAt: ${plan.checkedAt})`);
-              }
-            }
-            if (stale.length > 0) {
-              console.log("::warning::以下のプランのデータ確認日が90日を超えています: " + stale.join(", "));
-            } else {
-              console.log("すべてのプランのデータは90日以内に確認されています。");
-            }
-          '
+          STALE=$(node scripts/check-freshness.mjs)
+          if [ -n "$STALE" ]; then
+            echo "::warning::確認日が90日を超えたプランが $(echo "$STALE" | wc -l) 件あります"
+            echo "$STALE"
+          else
+            echo "すべてのプランのデータは90日以内に確認されています。"
+          fi
 
   e2e:
     runs-on: ubuntu-latest
