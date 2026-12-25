@@ -1,8 +1,10 @@
 # データ出典一覧（DATA_SOURCES.md）
 
-最終更新: 2026-12-24 / 対象: `src/data/plans.json`（146件）
+最終更新: 2026-12-25 / 対象: `src/data/plans.json`（146件）
 
 ## 確認方法
+- 2026-12-25: 確認日が2026年9月の53件とMicrosoft 365 Premiumの計54件を公式ページで再確認しました。更新できたのは4件（Microsoft 365 Premium、Perplexity Pro、c.ai+、Prezi Premium）です。50件は確認できず、確認日を変えていません（通信先の制限、HTTP 403、料金の記載なしなど）。
+- 2026-12-25の抜き取り照合: 10月以降に確認した92件から30件を照合し、一致25件・食い違い1件（Adobe Firefly Standardの年払い掲載漏れ、修正済み）・照合できず4件でした。
 - 2026-12-24: 90日を超えていた58件を再度対象にし、5件を更新しました（Kimiは旧AndanteをGoに置き換え）。残る53件は確認できていません。多くは通信先の制限（cursor.com、zoom.us、play.htなど）、ボット対策（HTTP 403）、ドル建て料金が表示されないことが理由です。
 - 2026-12-24の照合: 更新した5件のうち4件（Kimi、Fathom、tl;dv、Warp）の料金を、取得した公式ページの本文と2回目の突き合わせで確認しました。不一致は0件でした。
 - 2026-12-23: 確認日が90日を超えていた78件を対象に、公式ページをブラウザ（Playwright）で開いて照合しました。17件を更新し、3件は掲載を終了しました。残る58件は確認できていません（接続制限・表示不可・ドル建て料金の記載なしなど）。
@@ -27,15 +29,15 @@
 | Gemini Google AI Pro | $19.99 | $16.67 | https://one.google.com/about/google-ai-plans/ | 2026-12-18 |
 | Gemini Google AI Ultra（$99.99ティア） | $99.99 | — | https://one.google.com/about/google-ai-plans/ | 2026-12-18 |
 | Gemini Google AI Ultra（$199.99ティア） | $199.99 | — | https://gemini.google/subscriptions/ | 2026-12-15 |
-| Perplexity Pro | $20 | $16.67 | https://www.perplexity.ai/pricing | 2026-09-23 |
+| Perplexity Pro | $20 | — | https://www.perplexity.ai/hub/blog/ai-costs | 2026-12-25 |
 | Perplexity Max | $200 | $166.67 | https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max | 2026-12-22 |
 | Grok SuperGrok | $30 | $25 | https://x.ai/pricing | 2026-09-23 |
 | Grok SuperGrok Heavy | $300 | $250 | https://x.ai/pricing | 2026-09-23 |
-| Microsoft Copilot Microsoft 365 Premium | $19.99 | — | https://www.microsoft.com/en-us/microsoft-365/premium | 2026-09-27 |
+| Microsoft Copilot Microsoft 365 Premium | $19.99 | $16.67 | https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products | 2026-12-25 |
 | Mistral Vibe（旧Le Chat） Pro | $14.99 | — | https://mistral.ai/products/le-chat | 2026-12-22 |
 | You.com YouPro | $20 | $15 | https://you.com/pricing | 2026-09-23 |
 | Poe Premium | $19.99 | — | https://poe.com/pricing | 2026-09-23 |
-| Character.AI c.ai+ | $9.99 | $7.92 | https://character.ai/character-ai-plus | 2026-09-23 |
+| Character.AI c.ai+ | — | $7.92 | https://character.ai/subscribe | 2026-12-25 |
 | Qwen Chat（通義千問） 高級会員（Premium） | $2.68 | $2.35 | https://chat.qwen.ai | 2026-09-23 |
 | Kimi Go | $6.9 | $5.49 | https://www.kimi.com/en/help/membership/membership-pricing | 2026-12-24 |
 | 豆包（Doubao） 標準版（連続包月） | $9.58 | $8.08 | https://www.doubao.com/ | 2026-09-23 |
@@ -57,7 +59,7 @@
 | Blackbox AI Pro | $10 | — | https://www.blackbox.ai/pricing | 2026-09-23 |
 | Pieces for Developers Pro | $18.99 | — | https://pieces.app/pricing | 2026-12-22 |
 | Midjourney Standard | $30 | $24 | https://www.midjourney.com/pricing | 2026-12-15 |
-| Adobe Firefly Standard | $9.99 | — | https://www.adobe.com/products/firefly/plans.html | 2026-12-16 |
+| Adobe Firefly Standard | $9.99 | $7 | https://www.adobe.com/products/firefly/plans.html | 2026-12-25 |
 | Ideogram Plus | $20 | $16 | https://ideogram.ai/pricing | 2026-12-22 |
 | Leonardo AI Premium | $30 | $24 | https://leonardo.ai/pricing | 2026-09-23 |
 | Recraft Pro | $20 | $16 | https://www.recraft.ai/docs/plans-and-billing/paid-plans | 2026-12-22 |
@@ -140,7 +142,7 @@
 | Beautiful.ai Pro | — | $14.5 | https://www.beautiful.ai/pricing | 2026-12-22 |
 | Framer Pro | — | $30 | https://www.framer.com/pricing/ | 2026-12-23 |
 | Pitch Plus | $15 | $12 | https://pitch.com/pricing | 2026-09-23 |
-| Prezi Premium | $25 | — | https://prezi.com/pricing/ | 2026-09-23 |
+| Prezi Premium | — | — | https://prezi.com/blog/ai-presentation-maker-plans-and-costs-2026/ | 2026-12-25 |
 | Designs.ai Basic | $29 | — | https://designs.ai/en/pricing | 2026-09-23 |
 | Looka Brand Kit（年払いのみ） | — | $8 | https://looka.com/pricing/ | 2026-09-23 |
 | Uizard Pro | $19 | $12 | https://uizard.io/pricing/ | 2026-12-23 |

@@ -1,6 +1,13 @@
 {
-  "lastCheckedAt": "2026-12-24",
+  "lastCheckedAt": "2026-12-25",
   "articles": [
+    {
+      "id": "2026-12-25-recheck",
+      "date": "2026-12-25",
+      "title": "Microsoft 365 Premiumなど5件の掲載内容を更新しました",
+      "body": "公式ページをもとに、Microsoft 365 PremiumとAdobe Firefly Standardの年払い料金を追加しました。Perplexity Proの年払い、c.ai+とPrezi Premiumの月払いは、公式で確認できないため未確認にしました。確認できなかったプランは、以前の確認日のまま掲載しています。",
+      "relatedServices": []
+    },
     {
       "id": "2026-12-24-recheck",
       "date": "2026-12-24",
