@@ -38,7 +38,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          GH_REPO: ${{ github.repository }}
         run: |
           TITLE="[自動チェック] 確認日が90日を超えたプランがあります"
           BODY_FILE=$(mktemp)
@@ -52,9 +51,6 @@ jobs:
 
           # ラベルが未作成だと issue create が失敗し通知が届かないため、先に用意する
           gh label create data-freshness --color FBCA04 --force
-          # ラベルが未作成だと issue の作成が失敗するため、先に用意する
-          gh label create data-freshness --color FBCA04 --description "データの再確認が必要" --force
-
           EXISTING=$(gh issue list --search "$TITLE in:title" --state open --json number --jq '.[0].number' || true)
           if [ -n "$EXISTING" ]; then
             gh issue comment "$EXISTING" --body-file "$BODY_FILE"

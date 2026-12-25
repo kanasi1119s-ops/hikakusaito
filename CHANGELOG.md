@@ -6,9 +6,8 @@
 - Microsoft 365 Premium・Adobe Firefly Standardの年払い料金を追加
 - Perplexity Proの年払い、c.ai+とPrezi Premiumの月払いを、公式で確認できないため未確認に変更
 
-### Fixed
-- 毎日のデータ鮮度チェックが、Issueのラベル未作成で失敗していた
-- CIの鮮度チェックが日付を2026-09-23に固定していて警告が出なかった
+### Changed
+- CIと毎日の鮮度チェックの判定を `scripts/check-freshness.mjs` に共通化
 
 ## [Unreleased] - 2026-12-24
 
