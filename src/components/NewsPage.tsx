@@ -6,7 +6,7 @@ export function NewsPage() {
     <section className="news-page">
       <h2>お知らせ</h2>
       <p className="news-page__updated">
-        最終確認日: {NEWS_LAST_CHECKED_AT}（毎朝9時頃に、掲載しているAIサービスの料金・仕様に変化がないか確認しています。変化がない日は更新しません）
+        最終確認日: {NEWS_LAST_CHECKED_AT}（料金の確認は不定期です。最新の料金は各社の公式サイトでご確認ください）
       </p>
 
       {NEWS_ARTICLES.length === 0 ? (
