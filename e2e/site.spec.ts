@@ -65,7 +65,7 @@ test.describe("比較サイトの主要フロー", () => {
 
   test("上限予算に0を入れると無料プランのみの表示になり崩れない", async ({ page }) => {
     await page.goto("/");
-    await page.getByLabel("上限予算（月払い換算・米ドル）").fill("0");
+    await page.getByLabel("上限予算（1か月あたり・米ドル）").fill("0");
     await expect(page.locator(".plan-table__empty")).toBeVisible();
   });
 

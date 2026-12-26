@@ -1,5 +1,20 @@
 # Changelog
 
+## [Unreleased] - 2026-12-26
+
+### Added
+- xAI「The X Subscription」の4プラン（Plus・Premium・Super・Ultra）
+
+### Changed
+- SuperGrok 2件とCursor Proに「（旧プラン）」と表示
+- Coda AI → Superhuman Docs、Podcastle → Async の名称と料金を更新。ほか複数の料金と確認日を更新
+
+### Removed
+- Tome Pro、Play.ht Creator（サービス終了）
+
+### Fixed
+- 年払いを選んでも予算の絞り込みが月払い額で判定されていた不具合
+
 ## [Unreleased] - 2026-12-25
 
 ### Changed
