@@ -45,3 +45,16 @@ describe("applyFilters", () => {
     expect(result.map((p) => p.id)).toEqual(["c"]);
   });
 });
+
+describe("applyFilters の予算と支払い方法", () => {
+  const plans = [{ id: "annual-only", priceMonthlyUsd: null, priceAnnualMonthlyUsd: 16.67 }];
+
+  it("年払いを選ぶと、年払いの月あたり額で予算を判定する", () => {
+    const result = applyFilters(plans, { ...DEFAULT_FILTERS, billingCycle: "annual", maxPriceUsd: 20 });
+    expect(result).toHaveLength(1);
+  });
+
+  it("月払いでは、月払い額が未確認のプランは予算の絞り込みに含めない", () => {
+    expect(applyFilters(plans, { ...DEFAULT_FILTERS, maxPriceUsd: 20 })).toEqual([]);
+  });
+});

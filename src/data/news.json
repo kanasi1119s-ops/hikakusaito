@@ -1,6 +1,13 @@
 {
-  "lastCheckedAt": "2026-12-25",
+  "lastCheckedAt": "2026-12-26",
   "articles": [
+    {
+      "id": "2026-12-26-recheck",
+      "date": "2026-12-26",
+      "title": "Grokの新料金体系などを反映しました",
+      "body": "xAIの「The X Subscription」4プランを追加し、SuperGrokとCursor Proは旧プランと表示しました。Superhuman Docs（旧Coda）、Async（旧Podcastle）の名称と料金、ほか複数の料金を更新しました。Tome ProとPlay.htは、サービス終了を伝える複数の第三者情報をもとに掲載を終了しました。公式で確認できない料金は「未確認」にしています。",
+      "relatedServices": []
+    },
     {
       "id": "2026-12-25-recheck",
       "date": "2026-12-25",

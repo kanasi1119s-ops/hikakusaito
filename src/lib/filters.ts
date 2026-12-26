@@ -43,7 +43,9 @@ export function applyFilters<T extends Record<string, unknown>>(
     }
 
     if (filters.maxPriceUsd !== null) {
-      const price = Number(plan.priceMonthlyUsd ?? Infinity);
+      // 年払いを選んだときは、年払いの月あたり額があればそれで判定する（試算と同じ考え方）
+      const annual = filters.billingCycle === "annual" ? plan.priceAnnualMonthlyUsd : null;
+      const price = Number(annual ?? plan.priceMonthlyUsd ?? Infinity);
       if (price > filters.maxPriceUsd) return false;
     }
 

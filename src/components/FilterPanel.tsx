@@ -71,7 +71,7 @@ export function FilterPanel({ filters, onChange }: FilterPanelProps) {
       </fieldset>
 
       <div className="filter-panel__row">
-        <label htmlFor="max-price">上限予算（月払い換算・米ドル）</label>
+        <label htmlFor="max-price">上限予算（1か月あたり・米ドル）</label>
         <input
           id="max-price"
           type="number"
