@@ -3,7 +3,7 @@
 最終更新: 2026-12-27 / 対象: `src/data/plans.json`（147件）
 
 ## 確認方法
-- 2026-12-27: 確認日が90日を超えていた30件を再確認しました。12件を更新し（12件の内訳は変更履歴を参照）、You.com YouPro は掲載を終了しました。残る18件は公式情報で確認できず、値と確認日を変えていません: SuperGrok、SuperGrok Heavy、Qwen Chat、豆包、智譜清言、Coze、訊飛星火、Fotor Pro、Clipdrop Pro、Voicemod Pro、Boomy、Copysmith、INK、Scholarcy、Course Hero、Photomath Plus、StudyFetch、Brainly Plus。
+- 2026-12-27: 確認日が90日を超えていた30件を再確認しました。11件を更新し（内訳は変更履歴を参照。うち4件は料金を「未確認」にしました）、You.com YouPro は掲載を終了しました。残る18件は公式情報で確認できず、値と確認日を変えていません: SuperGrok、SuperGrok Heavy、Qwen Chat、豆包、智譜清言、Coze、訊飛星火、Fotor Pro、Clipdrop Pro、Voicemod Pro、Boomy、Copysmith、INK、Scholarcy、Course Hero、Photomath Plus、StudyFetch、Brainly Plus。
 - 2026-12-27に食い違いが見つかったが未反映の点: Fotorの公式ページの検索表示は月$8.99・年$39.99で、掲載値（月$12.99・年$107.88）と異なります。表示が古い可能性があるため変えていません。
 - 2026-12-27の掲載終了の根拠: you.com/pricing の本文は開発者向けAPIのみで、公式サポート記事（検索結果の表示）は、チャット契約をやめると再契約できないとしています。
 - 2026-12-26: 主に公式ドメインに限定した検索結果の表示で確認しました（ページ本文の直接取得ではありません）。多くの公式サイトは通信先の制限やHTTP 403で取得できません。
