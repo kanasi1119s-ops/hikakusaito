@@ -24,11 +24,12 @@ export function applyFilters<T extends Record<string, unknown>>(
 ): T[] {
   return plans.filter((plan) => {
     if (filters.keyword.trim()) {
-      // 全角英数字でも一致するように正規化する
-      const kw = filters.keyword.trim().normalize("NFKC").toLowerCase();
-      const company = String(plan.company ?? "").toLowerCase();
-      const service = String(plan.service ?? "").toLowerCase();
-      const planName = String(plan.planName ?? "").toLowerCase();
+      // 全角・半角の違いがあっても一致するように、入力と掲載名の両方を正規化する
+      const normalize = (v: unknown) => String(v ?? "").normalize("NFKC").toLowerCase();
+      const kw = normalize(filters.keyword.trim());
+      const company = normalize(plan.company);
+      const service = normalize(plan.service);
+      const planName = normalize(plan.planName);
       if (!company.includes(kw) && !service.includes(kw) && !planName.includes(kw)) {
         return false;
       }

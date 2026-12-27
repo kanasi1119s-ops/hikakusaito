@@ -30,3 +30,12 @@ test("共有URLに不正なIDがあっても比較件数がずれない", async 
   await page.goto("/?selected=zzz,zzz,chatgpt-plus");
   await expect(page.getByRole("button", { name: /横並び比較.*1/ })).toBeVisible();
 });
+
+test("スマホ幅で4件を比較してもページ全体は横にはみ出さない", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 800 });
+  await page.goto("/?selected=chatgpt-plus,claude-pro,pitch-plus,designsai-basic");
+  await page.getByRole("button", { name: /横並び比較/ }).click();
+  await expect(page.locator(".compare-card")).toHaveCount(4);
+  const width = await page.evaluate(() => document.documentElement.scrollWidth);
+  expect(width).toBeLessThanOrEqual(375);
+});

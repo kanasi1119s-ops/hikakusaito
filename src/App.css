@@ -467,3 +467,25 @@ fieldset.filter-panel__row {
   padding: 8px 12px;
   font-size: 0.9rem;
 }
+
+/* 比較表が画面より広いときは、ページ全体ではなく比較の欄の中だけを横に動かす */
+.compare-view {
+  overflow-x: auto;
+}
+
+@media (max-width: 640px) {
+  .compare-table th[scope="row"] {
+    white-space: normal;
+    width: 6.5rem;
+    position: sticky;
+    left: 0;
+  }
+
+  .compare-table td {
+    min-width: 5.5rem;
+  }
+
+  .compare-table {
+    overflow: visible;
+  }
+}
