@@ -1,6 +1,13 @@
 {
-  "lastCheckedAt": "2026-12-26",
+  "lastCheckedAt": "2026-12-27",
   "articles": [
+    {
+      "id": "2026-12-27-recheck",
+      "date": "2026-12-27",
+      "title": "確認が古くなっていた料金を見直しました",
+      "body": "NightCafe、Vidu、Meta One（プラン名をCoreに訂正）、Designs.ai（BasicからGoへ）などの掲載内容を更新しました。You.com YouProは新規の申し込みができないとみられるため掲載を終了しました。Pitch、Verbit、Blackbox AI、Adobe Podcastは、米ドルの月額料金を確認できないため「未確認」にしています。",
+      "relatedServices": []
+    },
     {
       "id": "2026-12-26-recheck",
       "date": "2026-12-26",

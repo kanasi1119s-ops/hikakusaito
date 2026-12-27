@@ -1,5 +1,19 @@
 # Changelog
 
+## [Unreleased] - 2026-12-27
+
+### Changed
+- 料金と確認日を更新: NightCafe（月$12.49・年$89.91）、Vidu（年$99）、Meta One Core（名称訂正）、Designs.ai（Basic→Go）、Magnific（旧Freepik）、Talkie+、Semrush
+- 米ドル料金を確認できず「未確認」に変更: Pitch Plus、Verbit、Blackbox AI Pro（月払い）、Adobe Podcast Premium
+- 参考為替レートを161.93円/USD（2026-12-25）に更新
+
+### Removed
+- You.com YouPro（公式の料金ページから個人向けプランがなくなったため）
+
+### Fixed
+- 全角の括弧や英字を含むプラン名が、キーワード検索で見つからないことがある不具合
+- スマホ幅の横並び比較で、ページ全体が横にはみ出す不具合
+
 ## [Unreleased] - 2026-12-26
 
 ### Added
