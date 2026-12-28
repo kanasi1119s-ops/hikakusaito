@@ -20,7 +20,7 @@ test("降順で並べ替えても未確認の料金は末尾になる", async ({
 });
 
 test("90日を超えたデータがあると注意書きが出る", async ({ page }) => {
-  await page.clock.setFixedTime(new Date("2027-01-05T00:00:00Z"));
+  await page.clock.setFixedTime(new Date("2027-04-05T00:00:00Z"));
   await page.goto("/");
   await expect(page.locator(".stale-notice")).toContainText("確認日から90日を超えています");
   await expect(page.locator(".stale-badge").first()).toBeVisible();
