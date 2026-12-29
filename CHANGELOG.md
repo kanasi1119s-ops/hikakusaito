@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased] - 2026-12-29
+
+### Fixed
+- 出典ページの表示と照合し、Google AI Plusの月額を$7.99から$4.99に訂正
+- Supernormal Teamの年払い、ClickUp Businessの月払いを追加。Warp Buildは料金を「未確認」に変更
+- 料金を確認できた65件の確認日を更新
+
+### Added
+- 説明書の手順1〜6を実画面でたどるE2Eテスト（`e2e/manual.spec.ts`）と、全手順のスマホ画像
+
 ## [Unreleased] - 2026-12-28
 
 ### Changed

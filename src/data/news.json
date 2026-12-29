@@ -1,6 +1,16 @@
 {
-  "lastCheckedAt": "2026-12-27",
+  "lastCheckedAt": "2026-12-29",
   "articles": [
+    {
+      "id": "2026-12-29-official-check",
+      "date": "2026-12-29",
+      "title": "出典ページと照合して料金を訂正しました",
+      "body": "Google AI Plusの月額を$7.99から$4.99に訂正しました。Supernormal Teamの年払いとClickUp Businessの月払いを追加しました。Warp Buildは公式料金ページに掲載がないため「未確認」にしています。",
+      "relatedServices": [
+        "Gemini",
+        "Supernormal"
+      ]
+    },
     {
       "id": "2026-12-27-recheck",
       "date": "2026-12-27",
