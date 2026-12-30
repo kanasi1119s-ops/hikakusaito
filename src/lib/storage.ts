@@ -1,3 +1,6 @@
+import { CATEGORY_ORDER } from "../data/axes";
+import { FEATURE_KEYS } from "./filters";
+
 const FAVORITES_KEY = "hikakusaito.favorites.v1";
 const CONDITIONS_KEY = "hikakusaito.conditions.v1";
 
@@ -38,7 +41,7 @@ export function sanitizeConditions(value: unknown): SavedConditions | null {
   const v = value as Record<string, unknown>;
   const result: SavedConditions = {
     requiredFeatures: Array.isArray(v.requiredFeatures)
-      ? v.requiredFeatures.filter((f): f is string => typeof f === "string")
+      ? v.requiredFeatures.filter((f): f is string => typeof f === "string" && FEATURE_KEYS.includes(f))
       : [],
     maxPriceUsd:
       typeof v.maxPriceUsd === "number" && Number.isFinite(v.maxPriceUsd) && v.maxPriceUsd >= 0
@@ -48,7 +51,10 @@ export function sanitizeConditions(value: unknown): SavedConditions | null {
   };
   if (typeof v.months === "number" && Number.isFinite(v.months)) result.months = clampMonths(v.months);
   if (typeof v.keyword === "string") result.keyword = v.keyword;
-  if (typeof v.category === "string") result.category = v.category;
+  // 存在しない分野が残ると表が空のままになるため、選択肢にある値だけを採用する
+  if (typeof v.category === "string" && (v.category === "all" || CATEGORY_ORDER.includes(v.category))) {
+    result.category = v.category;
+  }
   return result;
 }
 

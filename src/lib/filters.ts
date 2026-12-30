@@ -1,5 +1,15 @@
 import type { BillingCycle } from "./calc";
 
+/** 「必要な機能」で選べる項目のキー。保存データの検査にも使う。 */
+export const FEATURE_KEYS: readonly string[] = [
+  "webSearch",
+  "deepResearch",
+  "imageGeneration",
+  "videoGeneration",
+  "agentFeature",
+  "hasFreeTier",
+];
+
 export interface FilterState {
   requiredFeatures: string[];
   maxPriceUsd: number | null;

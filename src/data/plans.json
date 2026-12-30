@@ -1,5 +1,5 @@
 {
-  "dataUpdatedAt": "2026-12-29",
+  "dataUpdatedAt": "2026-12-30",
   "exchangeRate": {
     "jpyPerUsd": 161.93,
     "asOf": "2026-12-25",
@@ -277,8 +277,8 @@
       "teamPlanAvailable": true,
       "usageNote": "検索・調査（Deep Research）を強化。回数上限は公式情報で確認できず。",
       "sourceUrl": "https://www.perplexity.ai/hub/blog/ai-costs",
-      "checkedAt": "2026-12-25",
-      "note": "2026-12-25に公式ブログ（料金ページではない）で月払い$20を確認。年払いの金額は公式情報で確認できず。",
+      "checkedAt": "2026-12-30",
+      "note": "2026-12-30: 公式ブログ（料金ページではありません。2026年10月時点の表）で月$20を確認しました。年払いの金額は確認できていません。",
       "descriptionJa": "検索に特化したAIアシスタント。複数の情報源を調べて出典つきで回答するのが特徴。",
       "popularityTier": 2
     },
@@ -477,8 +477,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Word/Excel/PowerPoint/Outlook内でのAI優先アクセスを含む。以前の単体プランCopilot Proの機能は本プランに統合されたとされる。",
       "sourceUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
-      "checkedAt": "2026-12-25",
-      "note": "2026-12-25に米国向け公式比較ページで通常価格の月払い$19.99・年払い$199.99を確認。初月・初年の割引価格は反映していない。Copilot Proの終了時期は公式で確認できていない。",
+      "checkedAt": "2026-12-30",
+      "note": "2026-12-30: 公式の比較ページで月$19.99・年$199.99（米国向け表示。初回割引は含めていません）を確認しました。",
       "descriptionJa": "Word・Excel・PowerPoint・Outlookなど、Microsoft 365製品内でAI機能（Copilot）を優先的に利用できるプラン。",
       "popularityTier": 1
     },
@@ -828,8 +828,8 @@
       "teamPlanAvailable": true,
       "usageNote": "無制限のコード補完に加え月15ドル相当のAIクレジットを含む。2026年6月にトークン従量制のGitHub AIクレジット制度へ移行（1クレジット=0.01ドル）。上位にPro+($39)、Max($100)あり。",
       "sourceUrl": "https://github.com/features/copilot/plans",
-      "checkedAt": "2026-12-15",
-      "note": "公式サイトへ直接アクセスできないため、複数の二次情報源（2026-12-15時点）で再確認。公開前に公式ページでの目視確認を推奨。価格に変更なし。",
+      "checkedAt": "2026-12-30",
+      "note": "2026-12-30: 公式の機能ページで月$10を確認しました。",
       "popularityTier": 1
     },
     {
@@ -1403,8 +1403,8 @@
       "teamPlanAvailable": true,
       "usageNote": "コンピュートユニット5,000/月付与(画像換算で約833枚相当)。商用ライセンス付き。動画モデルは上位Proプラン以上で利用可。",
       "sourceUrl": "https://www.krea.ai/pricing",
-      "checkedAt": "2026-12-23",
-      "note": "2026-12-23: 公式ページで料金を確認しました。 2026-12-29: 月払い$9は確認。年払いはページ内の表示（$5.25と年$48お得）が一致せず、金額は変更していません。",
+      "checkedAt": "2026-12-30",
+      "note": "2026-12-30: 公式料金ページで月払い$9・年払い月$5（年$48お得）を確認しました。",
       "popularityTier": 3
     },
     {
@@ -1603,8 +1603,8 @@
       "teamPlanAvailable": true,
       "usageNote": "月80クレジット付与、AIアバター4種・ストレージ20GB付帯。",
       "sourceUrl": "https://invideo.io/pricing/",
-      "checkedAt": "2026-12-18",
-      "note": "情報源間で月額$35〜$100など表記のばらつきが大きかったため、公式pricingページに近いとみられる数値($35/月払い、年払い$17/月)を採用。確度は中程度。 【2026-12-18更新】invideo.io/pricingでPlusが月払い$60・年払い月$30（年$360）と表示。第三者情報ではPlus年払い月$24とするものもあり。最安プランはStarter（月$20）に変わっている。公開前に要目視確認。",
+      "checkedAt": "2026-12-30",
+      "note": "2026-12-30: 公式料金ページでPlusの月払い$60・年払い月$30（年$360）を確認しました。",
       "popularityTier": 3
     },
     {

@@ -1,8 +1,10 @@
 # データ出典一覧（DATA_SOURCES.md）
 
-最終更新: 2026-12-29 / 対象: `src/data/plans.json`（147件）
+最終更新: 2026-12-30 / 対象: `src/data/plans.json`（147件）
 
 ## 確認方法
+- 2026-12-30: 出典ページをブラウザで開いて料金の表示を再照合し、5件（GitHub Copilot Pro、Krea Basic、InVideo Plus、Microsoft 365 Premium、Perplexity Pro）の確認日を更新しました。料金の数値は変えていません。Perplexity Proは料金ページではなく公式ブログが根拠です。Krea Basicの年払い表示の食い違いは解消していました。
+- 2026-12-30: Kimi Goの公式ページは、この環境からは人民元（¥49/月・年払い月¥39）の表示のみで、掲載のドル額は確認できませんでした（値と確認日は変えていません）。
 - 2026-12-29: 出典137ページのうち101ページを開けたため、ブラウザ（Playwright）で表示した本文と掲載料金を照合しました。料金の項目がすべて表示で確認できた65件の確認日を更新しました（米国向けの表示）。一部の項目しか表示されないプランは、確認日を変えていません。
 - 2026-12-29の訂正: Google AI Plus 月額 $7.99→$4.99、Supernormal Team 年払い（月換算）$18・年$216を追加、ClickUp Business 月払い$25を追加、Warp Build は公式料金ページから掲載が消えたため「未確認」に変更。
 - 2026-12-29の未解決: Krea Basic の年払いは、同じページ内の表示（月$5.25と「年$48お得」）が一致しません。
@@ -41,7 +43,7 @@
 | Gemini Google AI Pro | $19.99 | $16.67 | https://one.google.com/about/google-ai-plans/ | 2026-12-29 |
 | Gemini Google AI Ultra（$99.99ティア） | $99.99 | — | https://one.google.com/about/google-ai-plans/ | 2026-12-29 |
 | Gemini Google AI Ultra（$199.99ティア） | $199.99 | — | https://gemini.google/subscriptions/ | 2026-12-29 |
-| Perplexity Pro | $20 | — | https://www.perplexity.ai/hub/blog/ai-costs | 2026-12-25 |
+| Perplexity Pro | $20 | — | https://www.perplexity.ai/hub/blog/ai-costs | 2026-12-30 |
 | Perplexity Max | $200 | $166.67 | https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max | 2026-12-22 |
 | Grok（The X Subscription） Plus | $8 | $6.67 | https://docs.grok.com/x-subscription/pricing | 2026-12-26 |
 | Grok（The X Subscription） Premium | $30 | $25 | https://docs.grok.com/x-subscription/pricing | 2026-12-26 |
@@ -49,7 +51,7 @@
 | Grok（The X Subscription） Ultra | $200 | $166.67 | https://docs.grok.com/x-subscription/pricing | 2026-12-26 |
 | Grok SuperGrok（旧プラン） | — | — | https://x.ai/pricing | 2026-12-28 |
 | Grok SuperGrok Heavy（旧プラン） | — | — | https://x.ai/pricing | 2026-12-28 |
-| Microsoft Copilot Microsoft 365 Premium | $19.99 | $16.67 | https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products | 2026-12-25 |
+| Microsoft Copilot Microsoft 365 Premium | $19.99 | $16.67 | https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products | 2026-12-30 |
 | Mistral Vibe（旧Le Chat） Pro | $14.99 | — | https://mistral.ai/products/le-chat | 2026-12-29 |
 | Poe Premium | — | $16.67 | https://poe.com/subscription_plans | 2026-12-29 |
 | Character.AI c.ai+ | — | $7.92 | https://character.ai/subscribe | 2026-12-29 |
@@ -63,7 +65,7 @@
 | Talkie Talkie+ | $9.99 | — | https://www.talkie-ai.com/ | 2026-12-27 |
 | Chai Pro | — | $13.33 | https://www.chai-ai.com/faq | 2026-12-29 |
 | Cursor Pro（旧プラン） | $20 | — | https://cursor.com/help/account-and-billing/pricing | 2026-12-26 |
-| GitHub Copilot Pro | $10 | — | https://github.com/features/copilot/plans | 2026-12-15 |
+| GitHub Copilot Pro | $10 | — | https://github.com/features/copilot/plans | 2026-12-30 |
 | Devin（旧Windsurf） Pro | $20 | — | https://windsurf.com/pricing | 2026-12-29 |
 | Replit Core | — | $18 | https://replit.com/pricing | 2026-12-22 |
 | JetBrains AI Assistant AI Pro（個人向け） | $10 | $8.33 | https://www.jetbrains.com/ai-ides/buy/ | 2026-12-23 |
@@ -86,7 +88,7 @@
 | Clipdrop Pro | — | — | https://clipdrop.co/pricing | 2026-12-28 |
 | Artbreeder Starter | — | $7.49 | https://www.artbreeder.com/pricing | 2026-12-29 |
 | PhotoRoom Pro | $12.99 | $7.5 | https://www.photoroom.com/blog/photoroom-vs-picsart | 2026-12-29 |
-| Krea AI Basic | $9 | $5 | https://www.krea.ai/pricing | 2026-12-23 |
+| Krea AI Basic | $9 | $5 | https://www.krea.ai/pricing | 2026-12-30 |
 | Runway Standard | $15 | $12 | https://runway.com/pricing | 2026-12-26 |
 | Pika Starter | $10 | $8 | https://pika.art/pricing | 2026-12-29 |
 | Luma AI (Dream Machine) Plus | $30 | $25 | https://lumalabs.ai/pricing | 2026-12-29 |
@@ -94,7 +96,7 @@
 | Synthesia Starter | $19 | $14 | https://www.synthesia.io/pricing | 2026-12-29 |
 | Kling AI Standard | $10 | — | https://kling.ai/app/membership/membership-plan | 2026-12-26 |
 | Descript Creator | $35 | $24 | https://www.descript.com/pricing | 2026-12-29 |
-| InVideo AI Plus | $60 | $30 | https://invideo.io/pricing/ | 2026-12-18 |
+| InVideo AI Plus | $60 | $30 | https://invideo.io/pricing/ | 2026-12-30 |
 | Elai.io Creator | $29 | $23 | https://elai.io/pricing | 2026-12-18 |
 | D-ID Lite | $5.9 | $4.7 | https://www.d-id.com/blog/best-ai-avatar-generators/ | 2026-12-29 |
 | Colossyan Professional | — | $59 | https://www.colossyan.com/pricing/ | 2026-12-29 |

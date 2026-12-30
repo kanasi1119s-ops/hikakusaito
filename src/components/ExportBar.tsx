@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import type { Plan } from "../lib/schema";
 import { downloadCsv, downloadJson } from "../lib/csv";
 import { buildBackup, restoreBackup } from "../lib/storage";
+import { localDateString } from "../lib/localDate";
 
 interface ExportBarProps {
   visiblePlans: Plan[];
@@ -10,21 +11,17 @@ interface ExportBarProps {
   jpyPerUsd: number;
 }
 
-function today(): string {
-  return new Date().toISOString().slice(0, 10);
-}
-
 export function ExportBar({ visiblePlans, shareUrl, onImported, jpyPerUsd }: ExportBarProps) {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [message, setMessage] = useState<string | null>(null);
 
   function handleCsvExport() {
-    downloadCsv(visiblePlans, `ai-plan-compare-${today()}.csv`, jpyPerUsd);
+    downloadCsv(visiblePlans, `ai-plan-compare-${localDateString()}.csv`, jpyPerUsd);
     setMessage("CSVファイルをダウンロードしました。");
   }
 
   function handleBackupExport() {
-    downloadJson(buildBackup(), `ai-plan-compare-backup-${today()}.json`);
+    downloadJson(buildBackup(), `ai-plan-compare-backup-${localDateString()}.json`);
     setMessage("お気に入り・条件のバックアップをダウンロードしました。");
   }
 
