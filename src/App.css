@@ -489,3 +489,9 @@ fieldset.filter-panel__row {
     overflow: visible;
   }
 }
+
+.filter-panel__calc-note {
+  width: 100%;
+  margin: 0;
+  font-size: 0.8rem;
+}

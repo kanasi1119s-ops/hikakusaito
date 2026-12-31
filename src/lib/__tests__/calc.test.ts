@@ -37,6 +37,19 @@ describe("estimateTotalCostUsd", () => {
     expect(estimateTotalCostUsd(basePlan, "annual", 12)).toBe(204);
   });
 
+  it("年払いは利用が1年未満でも1年分を計上し、超えたら次の1年分を足す", () => {
+    expect(estimateTotalCostUsd(basePlan, "annual", 1)).toBe(204);
+    expect(estimateTotalCostUsd(basePlan, "annual", 6)).toBe(204);
+    expect(estimateTotalCostUsd(basePlan, "annual", 13)).toBe(408);
+    expect(estimateTotalCostUsd(basePlan, "annual", 60)).toBe(1020);
+  });
+
+  it("年払いは月換算の丸め値ではなく年額の合計を優先する", () => {
+    const plan: Plan = { ...basePlan, priceAnnualTotalUsd: 200 };
+    expect(estimateTotalCostUsd(plan, "annual", 12)).toBe(200);
+    expect(estimateTotalCostUsd({ ...plan, priceAnnualTotalUsd: null }, "annual", 12)).toBe(204);
+  });
+
   it("年払いが提供されていないプランは月払い単価で計算する", () => {
     const plan: Plan = { ...basePlan, priceAnnualMonthlyUsd: null };
     expect(estimateTotalCostUsd(plan, "annual", 12)).toBe(240);

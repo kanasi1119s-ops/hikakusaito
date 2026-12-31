@@ -39,3 +39,17 @@ test("スマホ幅で4件を比較してもページ全体は横にはみ出さ�
   const width = await page.evaluate(() => document.documentElement.scrollWidth);
   expect(width).toBeLessThanOrEqual(375);
 });
+
+test("利用予定の月数は消して打ち直せて、年払いは1年分が表示される", async ({ page }) => {
+  await page.goto("/");
+  await page.getByLabel("支払い方法").first().selectOption("annual");
+  await page.getByLabel("サービス名・会社名で検索").fill("Claude");
+  const months = page.getByLabel("利用予定の月数");
+  await months.press("ControlOrMeta+a");
+  await months.press("Backspace");
+  await expect(months).toHaveValue("");
+  await months.pressSequentially("6");
+  await expect(months).toHaveValue("6");
+  const row = page.locator("table.plan-table tbody tr").filter({ has: page.getByRole("checkbox", { name: "Claude Pro を横並び比較に追加" }) });
+  await expect(row).toContainText("$200.00");
+});

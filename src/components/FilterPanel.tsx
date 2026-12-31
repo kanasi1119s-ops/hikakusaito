@@ -1,3 +1,4 @@
+import { useState } from "react";
 import type { FilterState } from "../lib/filters";
 import { clampMonths } from "../lib/storage";
 import { CATEGORY_LABELS, CATEGORY_ORDER } from "../data/axes";
@@ -17,6 +18,9 @@ const FEATURE_OPTIONS: { key: string; label: string }[] = [
 ];
 
 export function FilterPanel({ filters, onChange }: FilterPanelProps) {
+  // 入力の途中（空欄など）を保てるように、編集中の文字だけを別に持つ
+  const [monthsDraft, setMonthsDraft] = useState<string | null>(null);
+
   function toggleFeature(key: string) {
     const has = filters.requiredFeatures.includes(key);
     const next = has
@@ -108,10 +112,19 @@ export function FilterPanel({ filters, onChange }: FilterPanelProps) {
             type="number"
             min={1}
             max={60}
-            value={filters.months}
-            onChange={(e) => onChange({ ...filters, months: clampMonths(Number(e.target.value)) })}
+            value={monthsDraft ?? filters.months}
+            onChange={(e) => {
+              setMonthsDraft(e.target.value);
+              if (e.target.value !== "") {
+                onChange({ ...filters, months: clampMonths(Number(e.target.value)) });
+              }
+            }}
+            onBlur={() => setMonthsDraft(null)}
           />
         </label>
+        <p className="filter-panel__calc-note">
+          月払いは「月額×月数」です。年払いは1年分ずつ支払う前提で計算します（例: 6か月の利用でも1年分）。税は含みません。利用月数は1〜60です。
+        </p>
       </div>
     </section>
   );

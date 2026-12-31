@@ -1,8 +1,10 @@
 # データ出典一覧（DATA_SOURCES.md）
 
-最終更新: 2026-12-30 / 対象: `src/data/plans.json`（147件）
+最終更新: 2026-12-31 / 対象: `src/data/plans.json`（147件）
 
 ## 確認方法
+- 2026-12-31: 出典ページをブラウザで開き、月払いの切り替えも操作して料金と前後の文を照合しました。39件の確認日を更新しました（147件の約27%）。料金の数値の訂正はありません。機能の有無は対象外です。
+- 2026-12-31: 出典ページ137件のうち、エラーや拒否、料金の表示なしで照合できないものがありました。Avoma・Framer・ClickUp・InVideo Plus・Perplexity Proは、月払いか年払いの意味が確定できず確認日を変えていません。
 - 2026-12-30: 出典ページをブラウザで開いて料金の表示を再照合し、5件（GitHub Copilot Pro、Krea Basic、InVideo Plus、Microsoft 365 Premium、Perplexity Pro）の確認日を更新しました。料金の数値は変えていません。Perplexity Proは料金ページではなく公式ブログが根拠です。Krea Basicの年払い表示の食い違いは解消していました。
 - 2026-12-30: Kimi Goの公式ページは、この環境からは人民元（¥49/月・年払い月¥39）の表示のみで、掲載のドル額は確認できませんでした（値と確認日は変えていません）。
 - 2026-12-29: 出典137ページのうち101ページを開けたため、ブラウザ（Playwright）で表示した本文と掲載料金を照合しました。料金の項目がすべて表示で確認できた65件の確認日を更新しました（米国向けの表示）。一部の項目しか表示されないプランは、確認日を変えていません。
@@ -38,11 +40,11 @@
 | ChatGPT Pro（$200ティア） | $200 | — | https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers | 2026-12-22 |
 | ChatGPT Pro（$500ティア） | $500 | — | https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers | 2026-12-22 |
 | Claude Pro | $20 | $17 | https://claude.com/pricing | 2026-12-29 |
-| Claude Max | $100 | — | https://claude.com/pricing | 2026-12-29 |
-| Claude Ultra | $200 | — | https://claude.com/pricing | 2026-12-29 |
+| Claude Max | $100 | — | https://claude.com/pricing | 2026-12-31 |
+| Claude Ultra | $200 | — | https://claude.com/pricing | 2026-12-31 |
 | Gemini Google AI Pro | $19.99 | $16.67 | https://one.google.com/about/google-ai-plans/ | 2026-12-29 |
 | Gemini Google AI Ultra（$99.99ティア） | $99.99 | — | https://one.google.com/about/google-ai-plans/ | 2026-12-29 |
-| Gemini Google AI Ultra（$199.99ティア） | $199.99 | — | https://gemini.google/subscriptions/ | 2026-12-29 |
+| Gemini Google AI Ultra（$199.99ティア） | $199.99 | — | https://gemini.google/subscriptions/ | 2026-12-31 |
 | Perplexity Pro | $20 | — | https://www.perplexity.ai/hub/blog/ai-costs | 2026-12-30 |
 | Perplexity Max | $200 | $166.67 | https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max | 2026-12-22 |
 | Grok（The X Subscription） Plus | $8 | $6.67 | https://docs.grok.com/x-subscription/pricing | 2026-12-26 |
@@ -52,7 +54,7 @@
 | Grok SuperGrok（旧プラン） | — | — | https://x.ai/pricing | 2026-12-28 |
 | Grok SuperGrok Heavy（旧プラン） | — | — | https://x.ai/pricing | 2026-12-28 |
 | Microsoft Copilot Microsoft 365 Premium | $19.99 | $16.67 | https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products | 2026-12-30 |
-| Mistral Vibe（旧Le Chat） Pro | $14.99 | — | https://mistral.ai/products/le-chat | 2026-12-29 |
+| Mistral Vibe（旧Le Chat） Pro | $14.99 | — | https://mistral.ai/products/le-chat | 2026-12-31 |
 | Poe Premium | — | $16.67 | https://poe.com/subscription_plans | 2026-12-29 |
 | Character.AI c.ai+ | — | $7.92 | https://character.ai/subscribe | 2026-12-29 |
 | Qwen Chat（通義千問） 高級会員（Premium） | $2.68 | $2.35 | https://news.qq.com/rain/a/20260811A0AGMH00 | 2026-12-28 |
@@ -66,16 +68,16 @@
 | Chai Pro | — | $13.33 | https://www.chai-ai.com/faq | 2026-12-29 |
 | Cursor Pro（旧プラン） | $20 | — | https://cursor.com/help/account-and-billing/pricing | 2026-12-26 |
 | GitHub Copilot Pro | $10 | — | https://github.com/features/copilot/plans | 2026-12-30 |
-| Devin（旧Windsurf） Pro | $20 | — | https://windsurf.com/pricing | 2026-12-29 |
+| Devin（旧Windsurf） Pro | $20 | — | https://windsurf.com/pricing | 2026-12-31 |
 | Replit Core | — | $18 | https://replit.com/pricing | 2026-12-22 |
-| JetBrains AI Assistant AI Pro（個人向け） | $10 | $8.33 | https://www.jetbrains.com/ai-ides/buy/ | 2026-12-23 |
+| JetBrains AI Assistant AI Pro（個人向け） | $10 | $8.33 | https://www.jetbrains.com/ai-ides/buy/ | 2026-12-31 |
 | Warp（AIターミナル） Build | — | — | https://www.warp.dev/pricing | 2026-12-29 |
-| Bolt.new Pro | $25 | — | https://bolt.new/pricing | 2026-12-29 |
-| Lovable Pro | $25 | — | https://lovable.dev/pricing | 2026-12-29 |
+| Bolt.new Pro | $25 | — | https://bolt.new/pricing | 2026-12-31 |
+| Lovable Pro | $25 | — | https://lovable.dev/pricing | 2026-12-31 |
 | Devin Pro | $20 | — | https://devin.ai/pricing | 2026-12-29 |
 | Blackbox AI Pro | — | — | https://www.blackbox.ai/pricing | 2026-12-27 |
-| Pieces for Developers Pro | $18.99 | — | https://pieces.app/pricing | 2026-12-29 |
-| Midjourney Standard | $30 | $24 | https://www.midjourney.com/pricing | 2026-12-29 |
+| Pieces for Developers Pro | $18.99 | — | https://pieces.app/pricing | 2026-12-31 |
+| Midjourney Standard | $30 | $24 | https://www.midjourney.com/pricing | 2026-12-31 |
 | Adobe Firefly Standard | $9.99 | $7 | https://www.adobe.com/products/firefly/plans.html | 2026-12-25 |
 | Ideogram Plus | $20 | $16 | https://ideogram.ai/pricing | 2026-12-29 |
 | Leonardo AI Premium | $30 | $24 | https://leonardo.ai/pricing | 2026-12-26 |
@@ -86,25 +88,25 @@
 | Canva Pro | $18 | $15 | https://www.canva.com/pricing/ | 2026-12-16 |
 | Fotor Pro | — | — | https://www.fotor.com/pricing/ | 2026-12-28 |
 | Clipdrop Pro | — | — | https://clipdrop.co/pricing | 2026-12-28 |
-| Artbreeder Starter | — | $7.49 | https://www.artbreeder.com/pricing | 2026-12-29 |
+| Artbreeder Starter | — | $7.49 | https://www.artbreeder.com/pricing | 2026-12-31 |
 | PhotoRoom Pro | $12.99 | $7.5 | https://www.photoroom.com/blog/photoroom-vs-picsart | 2026-12-29 |
 | Krea AI Basic | $9 | $5 | https://www.krea.ai/pricing | 2026-12-30 |
 | Runway Standard | $15 | $12 | https://runway.com/pricing | 2026-12-26 |
-| Pika Starter | $10 | $8 | https://pika.art/pricing | 2026-12-29 |
+| Pika Starter | $10 | $8 | https://pika.art/pricing | 2026-12-31 |
 | Luma AI (Dream Machine) Plus | $30 | $25 | https://lumalabs.ai/pricing | 2026-12-29 |
-| HeyGen Creator | $29 | $24 | https://www.heygen.com/pricing | 2026-12-29 |
+| HeyGen Creator | $29 | $24 | https://www.heygen.com/pricing | 2026-12-31 |
 | Synthesia Starter | $19 | $14 | https://www.synthesia.io/pricing | 2026-12-29 |
 | Kling AI Standard | $10 | — | https://kling.ai/app/membership/membership-plan | 2026-12-26 |
-| Descript Creator | $35 | $24 | https://www.descript.com/pricing | 2026-12-29 |
+| Descript Creator | $35 | $24 | https://www.descript.com/pricing | 2026-12-31 |
 | InVideo AI Plus | $60 | $30 | https://invideo.io/pricing/ | 2026-12-30 |
-| Elai.io Creator | $29 | $23 | https://elai.io/pricing | 2026-12-18 |
-| D-ID Lite | $5.9 | $4.7 | https://www.d-id.com/blog/best-ai-avatar-generators/ | 2026-12-29 |
-| Colossyan Professional | — | $59 | https://www.colossyan.com/pricing/ | 2026-12-29 |
+| Elai.io Creator | $29 | $23 | https://elai.io/pricing | 2026-12-31 |
+| D-ID Lite | $5.9 | $4.7 | https://www.d-id.com/blog/best-ai-avatar-generators/ | 2026-12-31 |
+| Colossyan Professional | — | $59 | https://www.colossyan.com/pricing/ | 2026-12-31 |
 | Vidu Standard | $10 | $8.25 | https://www.vidu.com/pricing | 2026-12-27 |
 | CapCut Pro Pro | $19.99 | $15 | https://www.capcut.com/pricing | 2026-12-22 |
 | ElevenLabs Creator | $22 | $18.33 | https://elevenlabs.io/pricing | 2026-12-16 |
 | Suno Pro | $10 | $8 | https://suno.com/pricing | 2026-12-29 |
-| Udio Standard | $10 | $8 | https://www.udio.com/pricing | 2026-12-29 |
+| Udio Standard | $10 | $8 | https://www.udio.com/pricing | 2026-12-31 |
 | Murf AI Creator | $29 | $19 | https://murf.ai/pricing | 2026-12-23 |
 | Speechify Premium | $29 | $11.58 | https://speechify.com/pricing | 2026-12-22 |
 | WellSaid Labs Maker | — | — | https://wellsaidlabs.com/pricing | 2026-12-26 |
@@ -112,47 +114,47 @@
 | Async（旧Podcastle） Essentials | $19.99 | $11.99 | https://help.async.com/en/articles/6535067-how-does-async-creator-pricing-work | 2026-12-26 |
 | Adobe Podcast Premium | — | — | https://podcast.adobe.com/en/plans | 2026-12-27 |
 | Voicemod Pro | — | — | https://www.voicemod.net/pricing/ | 2026-12-28 |
-| LALAL.AI Pro | — | $15 | https://www.lalal.ai/pricing/ | 2026-12-29 |
+| LALAL.AI Pro | — | $15 | https://www.lalal.ai/pricing/ | 2026-12-31 |
 | Boomy Creator | $9.99 | — | https://boomy.com/pricing | 2026-12-28 |
-| Jasper Pro | $69 | $59 | https://www.jasper.ai/pricing | 2026-12-29 |
+| Jasper Pro | $69 | $59 | https://www.jasper.ai/pricing | 2026-12-31 |
 | Copy.ai Chat | $29 | $24 | https://www.copy.ai/pricing | 2026-12-22 |
 | Sudowrite Professional | $29 | $22 | https://docs.sudowrite.com/plans--account/wBnmhtSyMcWtk2BLzifGkz/what-plans-are-available/9gCe9ug7WX7SasXWeh3rcV | 2026-12-29 |
 | Grammarly Pro(旧Premium) | $30 | $12 | https://www.grammarly.com/plans | 2026-12-16 |
 | QuillBot Premium | $19.95 | $8.33 | https://quillbot.com/blog/frequently-asked-questions/how-much-is-quillbot-premium/ | 2026-12-29 |
 | Surfer SEO Standard | $119 | $99 | https://surfer.ai/pricing/ | 2026-12-26 |
-| Frase Starter | $69 | $55 | https://www.frase.io/pricing/ | 2026-12-29 |
-| Anyword Starter | $49 | $39 | https://www.anyword.com/pricing | 2026-12-29 |
-| Wordtune Unlimited | $19.99 | $9.99 | https://www.wordtune.com/plans | 2026-12-23 |
+| Frase Starter | $69 | $55 | https://www.frase.io/pricing/ | 2026-12-31 |
+| Anyword Starter | $49 | $39 | https://www.anyword.com/pricing | 2026-12-31 |
+| Wordtune Unlimited | $19.99 | $9.99 | https://www.wordtune.com/plans | 2026-12-31 |
 | ContentShake AI 標準プラン(アドオン) | $60 | — | https://www.semrush.com/contentshake/pricing/ | 2026-12-27 |
 | Simplified Pro | $29 | $19 | https://simplified.com/pricing | 2026-12-22 |
 | Copysmith Starter | — | — | https://www.copysmith.ai/pricing | 2026-12-28 |
 | INK Editor Professional | — | — | https://inkforall.com/pricing/ | 2026-12-28 |
-| Otter.ai Pro | $16.99 | $8.33 | https://otter.ai/pricing | 2026-12-29 |
+| Otter.ai Pro | $16.99 | $8.33 | https://otter.ai/pricing | 2026-12-31 |
 | Notta Pro | — | $8.17 | https://www.notta.ai/en/pricing | 2026-12-29 |
-| Fireflies.ai Pro | $18 | $10 | https://fireflies.ai/blog/fireflies-pricing-which-plan-is-right-for-you | 2026-12-29 |
-| Fathom Premium | $20 | $16 | https://www.fathom.ai/pricing | 2026-12-29 |
-| Grain Pro | $19 | $15 | https://grain.com/pricing | 2026-12-29 |
+| Fireflies.ai Pro | $18 | $10 | https://fireflies.ai/blog/fireflies-pricing-which-plan-is-right-for-you | 2026-12-31 |
+| Fathom Premium | $20 | $16 | https://www.fathom.ai/pricing | 2026-12-31 |
+| Grain Pro | $19 | $15 | https://grain.com/pricing | 2026-12-31 |
 | tl;dv Pro | $29 | $18 | https://tldv.io/app/pricing/ | 2026-12-24 |
-| Rev Essentials | $29.99 | $25.49 | https://www.rev.com/pricing | 2026-12-22 |
-| Sonix Core | $25 | $20.83 | https://sonix.ai/pricing | 2026-12-29 |
+| Rev Essentials | $29.99 | $25.49 | https://www.rev.com/pricing | 2026-12-31 |
+| Sonix Core | $25 | $20.83 | https://sonix.ai/pricing | 2026-12-31 |
 | Trint Pro | — | $79 | https://app.trint.com/plans | 2026-12-26 |
 | Verbit Self-Service | — | — | https://verbit.ai/pricing-package/ | 2026-12-27 |
-| Krisp Core | $16 | $8 | https://krisp.ai/pricing/ | 2026-12-23 |
+| Krisp Core | $16 | $8 | https://krisp.ai/pricing/ | 2026-12-31 |
 | Avoma Startup | $29 | $19 | https://www.avoma.com/pricing | 2026-12-22 |
 | MeetGeek Pro | $15.99 | $9.99 | https://meetgeek.ai/pricing | 2026-12-29 |
 | Supernormal Team | $20 | $18 | https://www.supernormal.com/pricing | 2026-12-29 |
-| Notion AI Business（Notion AI込み） | $24 | $20 | https://www.notion.com/pricing | 2026-12-29 |
+| Notion AI Business（Notion AI込み） | $24 | $20 | https://www.notion.com/pricing | 2026-12-31 |
 | Zoom AI Companion AI Companion Standalone | $10 | — | https://news.zoom.com/zoom-launches-ai-companion-3-0/ | 2026-12-26 |
-| Slack AI Business+ | $18 | $15 | https://slack.com/pricing | 2026-12-29 |
+| Slack AI Business+ | $18 | $15 | https://slack.com/pricing | 2026-12-31 |
 | ClickUp AI (ClickUp Brain) Business（Brain込み） | $25 | $17 | https://clickup.com/pricing | 2026-12-29 |
 | Superhuman Docs（旧Coda AI） Business（旧Team） | $40 | $33 | https://superhuman.com/plans/docs | 2026-12-26 |
-| Asana Intelligence Advanced（Asana Intelligence搭載） | $30.49 | $24.99 | https://asana.com/pricing | 2026-12-29 |
-| Reclaim AI Business | $18 | $15 | https://reclaim.ai/pricing | 2026-12-29 |
+| Asana Intelligence Advanced（Asana Intelligence搭載） | $30.49 | $24.99 | https://asana.com/pricing | 2026-12-31 |
+| Reclaim AI Business | $18 | $15 | https://reclaim.ai/pricing | 2026-12-31 |
 | Motion Pro AI | $29 | $19 | https://www.usemotion.com/pricing | 2026-12-23 |
-| Todoist AI Assist Pro | $7 | $5 | https://www.todoist.com/pricing | 2026-12-29 |
+| Todoist AI Assist Pro | $7 | $5 | https://www.todoist.com/pricing | 2026-12-31 |
 | Airtable AI Team | — | $20 | https://airtable.com/pricing | 2026-12-29 |
-| monday AI Pro | — | $19 | https://monday.com/pricing | 2026-12-29 |
-| Miro AI Starter | $10 | $8 | https://miro.com/process-mapping/ | 2026-12-29 |
+| monday AI Pro | — | $19 | https://monday.com/pricing | 2026-12-31 |
+| Miro AI Starter | $10 | $8 | https://miro.com/process-mapping/ | 2026-12-31 |
 | Gamma Pro | $25 | $18 | https://gamma.app/pricing | 2026-12-18 |
 | Beautiful.ai Pro | — | $14.5 | https://www.beautiful.ai/pricing | 2026-12-29 |
 | Framer Pro | — | $30 | https://www.framer.com/pricing/ | 2026-12-29 |
@@ -162,11 +164,11 @@
 | Looka Brand Kit（年払いのみ） | — | $8 | https://looka.com/pricing/ | 2026-12-26 |
 | Uizard Pro | $19 | $12 | https://uizard.io/pricing/ | 2026-12-23 |
 | Visme Business | — | $24.75 | https://www.visme.co/pricing/ | 2026-12-29 |
-| SlidesAI Pro | $12 | $10 | https://www.slidesai.io/ai-info | 2026-12-29 |
+| SlidesAI Pro | $12 | $10 | https://www.slidesai.io/ai-info | 2026-12-31 |
 | Plus AI Basic | $15 | $10 | https://plusai.com/pricing/ | 2026-12-29 |
 | Elicit Pro | — | $49 | https://elicit.com/pricing | 2026-12-29 |
 | Consensus Pro | $20 | $12 | https://help.consensus.app/en/articles/10087865-subscription-plans | 2026-12-26 |
-| Genspark Plus | $24.99 | $19.99 | https://www.genspark.ai/helpcenter/membership-plans | 2026-12-29 |
+| Genspark Plus | $24.99 | $19.99 | https://www.genspark.ai/helpcenter/membership-plans | 2026-12-31 |
 | SciSpace Premium | $20 | $12 | https://scispace.com/typeset-pricing/ | 2026-12-29 |
 | Scholarcy Personal(有料個人プラン) | — | — | https://www.scholarcy.com/pricing | 2026-12-28 |
 | Khanmigo Learner/Parent | $4 | $3.67 | https://www.khanmigo.ai/pricing | 2026-12-29 |
