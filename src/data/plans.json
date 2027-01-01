@@ -1,5 +1,5 @@
 {
-  "dataUpdatedAt": "2026-12-31",
+  "dataUpdatedAt": "2027-01-01",
   "exchangeRate": {
     "jpyPerUsd": 161.93,
     "asOf": "2026-12-25",
@@ -52,8 +52,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Pro 3プランの中で週あたりの利用枠が最も少ないプラン。正確な回数は非公開。",
       "sourceUrl": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-      "checkedAt": "2026-12-22",
-      "note": "料金は2026-12-22にOpenAI公式ヘルプで確認。機能の有無は以前の確認内容のままです。",
+      "checkedAt": "2027-01-01",
+      "note": "2027-01-01: 出典ページの本文で料金を確認し、掲載金額と一致しました。機能の有無は以前の確認内容のままです。",
       "descriptionJa": "OpenAIが提供する汎用AIチャットアシスタントのProプランのうち、利用量枠を抑えて価格を下げた新ティア。機能自体は上位ティアと同じ。",
       "popularityTier": 2
     },
@@ -77,8 +77,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Pro 100より多い週あたりの利用枠。正確な回数は非公開。",
       "sourceUrl": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-      "checkedAt": "2026-12-22",
-      "note": "料金は2026-12-22にOpenAI公式ヘルプで確認。機能の有無は以前の確認内容のままです。",
+      "checkedAt": "2027-01-01",
+      "note": "2027-01-01: 出典ページの本文で料金を確認し、掲載金額と一致しました。機能の有無は以前の確認内容のままです。",
       "descriptionJa": "OpenAIが提供する汎用AIチャットアシスタントの最上位プラン。Plusよりも幅広い利用量枠で同じ機能を使える。",
       "popularityTier": 1
     },
@@ -102,8 +102,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Pro 3プランの中で週あたりの利用枠が最も多いプラン。正確な回数は非公開。",
       "sourceUrl": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-      "checkedAt": "2026-12-22",
-      "note": "料金は2026-12-22にOpenAI公式ヘルプで確認。機能の有無は以前の確認内容のままです。",
+      "checkedAt": "2027-01-01",
+      "note": "2027-01-01: 出典ページの本文で料金を確認し、掲載金額と一致しました。機能の有無は以前の確認内容のままです。",
       "descriptionJa": "OpenAIが提供する汎用AIチャットアシスタントの最上位プラン。Proの3ティアのうち最も大きな利用量枠を持つ。",
       "popularityTier": 1
     },
@@ -302,8 +302,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Perplexity Labs（複数モデルを組み合わせた自動タスク実行）を無制限に近い形で利用可能とされる。",
       "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max",
-      "checkedAt": "2026-12-22",
-      "note": "料金のみ2026-12-22に公式ページで確認（WebFetchでの本文抽出）。機能の有無は以前の確認内容のままです。掲載中の金額と一致。年額は月換算×12の場合があります。",
+      "checkedAt": "2027-01-01",
+      "note": "2027-01-01: 出典ページの本文で料金を確認し、掲載金額と一致しました。機能の有無は以前の確認内容のままです。",
       "descriptionJa": "検索に特化したAIアシスタントの最上位プラン。より多くのAIモデルと自動タスク実行機能（Labs）を利用できる。",
       "popularityTier": 2
     },
@@ -603,8 +603,8 @@
       "teamPlanAvailable": false,
       "usageNote": "文書作成・プレゼン・Deep Research・Webサイト公開向け。Kimi Codeは含まれない。クレジットは毎月更新で繰り越しなし。中国向けの現行プランはGo・Plus・Pro・Max・Ultra。",
       "sourceUrl": "https://www.kimi.com/en/help/membership/membership-pricing",
-      "checkedAt": "2026-12-24",
-      "note": "2026-12-24: 公式ヘルプで月払い49元・年払い468元（2026年10月19日時点の表記）を確認。旧Andanteは既存契約者向けのため掲載をGoに置き換え。米ドルは1USD≈7.1CNYの目安換算。",
+      "checkedAt": "2027-01-01",
+      "note": "2027-01-01: 公式ヘルプで月払い49元・年払い468元（2026年10月19日時点の表記）を確認。米ドルは1USD≈7.1CNYの目安換算。機能の有無は以前の確認内容のままです。",
       "popularityTier": 3
     },
     {
@@ -878,8 +878,8 @@
       "teamPlanAvailable": true,
       "usageNote": "公式情報で確認できず: 利用枠の詳細は公式サイトをご確認ください。",
       "sourceUrl": "https://replit.com/pricing",
-      "checkedAt": "2026-12-22",
-      "note": "料金のみ2026-12-22に公式ページで確認（WebFetchでの本文抽出）。機能の有無は以前の確認内容のままです。年払い時$18を確認。月払い料金は表示の区別がつかず未確認。",
+      "checkedAt": "2027-01-01",
+      "note": "2027-01-01: 出典ページの本文で料金を確認し、掲載金額と一致しました。機能の有無は以前の確認内容のままです。",
       "popularityTier": 2
     },
     {
@@ -1728,8 +1728,8 @@
       "teamPlanAvailable": true,
       "usageNote": "4K書き出し、AIツール一式、クラウドストレージ約1TB付帯。価格は地域やアプリ内課金経由かどうかで変動する場合がある。",
       "sourceUrl": "https://www.capcut.com/pricing",
-      "checkedAt": "2026-12-22",
-      "note": "料金のみ2026-12-22に公式ページで確認（WebFetchでの本文抽出）。機能の有無は以前の確認内容のままです。掲載中の金額と一致。年額は月換算×12の場合があります。",
+      "checkedAt": "2027-01-01",
+      "note": "2027-01-01: 出典ページの本文で料金を確認し、掲載金額と一致しました。機能の有無は以前の確認内容のままです。",
       "popularityTier": 2
     },
     {
@@ -1753,8 +1753,8 @@
       "teamPlanAvailable": true,
       "usageNote": "月121,000クレジット（文字数相当）、プロ音声クローニング機能を利用可能",
       "sourceUrl": "https://elevenlabs.io/pricing",
-      "checkedAt": "2026-12-16",
-      "note": "公式ページに直接アクセスできない環境のため、G2・costbench等複数の比較サイト記事の記載を突き合わせて確認。Conversational AI（音声エージェント）機能があるためagentFeatureをtrueとした。 2026-12-16にWebSearch経由で複数の二次情報源を再照合（公式サイトへは環境制限で直接アクセス不可）。",
+      "checkedAt": "2027-01-01",
+      "note": "2027-01-01: 出典ページの本文で料金を確認し、掲載金額と一致しました。機能の有無は以前の確認内容のままです。初月割引（$11）は含めていません。",
       "popularityTier": 1
     },
     {
@@ -2078,8 +2078,8 @@
       "teamPlanAvailable": true,
       "usageNote": "公式情報で確認できず: 利用枠の詳細は公式サイトをご確認ください。",
       "sourceUrl": "https://www.copy.ai/pricing",
-      "checkedAt": "2026-12-22",
-      "note": "料金のみ2026-12-22に公式ページで確認（WebFetchでの本文抽出）。機能の有無は以前の確認内容のままです。公式ページにProプランの掲載がなく、Chatプランに差し替え。",
+      "checkedAt": "2027-01-01",
+      "note": "2027-01-01: 出典ページの本文で料金を確認し、掲載金額と一致しました。機能の有無は以前の確認内容のままです。",
       "popularityTier": 2
     },
     {
@@ -2303,8 +2303,8 @@
       "teamPlanAvailable": true,
       "usageNote": "AI機能は共通クレジット制(文章生成・画像生成等を横断的に消費)。無料版はデザイン機能中心で、AIクレジットは初回付与分のみ(継続付与なし)。",
       "sourceUrl": "https://simplified.com/pricing",
-      "checkedAt": "2026-12-22",
-      "note": "料金のみ2026-12-22に公式ページで確認（WebFetchでの本文抽出）。機能の有無は以前の確認内容のままです。値上げ。年額は月換算×12。",
+      "checkedAt": "2027-01-01",
+      "note": "2027-01-01: 出典ページの本文で料金を確認し、掲載金額と一致しました。機能の有無は以前の確認内容のままです。",
       "popularityTier": 3
     },
     {
@@ -2653,8 +2653,8 @@
       "teamPlanAvailable": true,
       "usageNote": "Startupプランは録音・文字起こし・AIノート・基本スケジューリングを含む。APIアクセスや高度な会話分析はOrganizationプラン以上で提供。無料プランはなく14日間無料トライアルのみ(クレジットカード不要)。",
       "sourceUrl": "https://www.avoma.com/pricing",
-      "checkedAt": "2026-12-22",
-      "note": "料金のみ2026-12-22に公式ページで確認（WebFetchでの本文抽出）。機能の有無は以前の確認内容のままです。掲載中の金額と一致。年額は月換算×12の場合があります。",
+      "checkedAt": "2027-01-01",
+      "note": "2027-01-01: 出典ページの本文で料金を確認し、掲載金額と一致しました。機能の有無は以前の確認内容のままです。",
       "popularityTier": 3
     },
     {
